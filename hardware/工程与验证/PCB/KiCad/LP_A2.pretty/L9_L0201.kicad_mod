@@ -1,0 +1,81 @@
+(footprint "L9_L0201"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "L9"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4c193b54-3aa3-43bd-8761-c759185ffeff")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.065)
+			)
+		)
+	)
+	(property "Value" "DNP"
+		(at 0 1.1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19eb8135-54d4-417d-9b79-918550f9b2e0")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f745d6c-000e-4760-b948-722a6518ebf0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a5e0d11d-5421-4891-ae4c-8f29521b4cef")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd dnp)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.44 -0.29) (xy -0.485922 -0.280866) (xy -0.524853 -0.254853) (xy -0.550866 -0.215922) (xy -0.56 -0.17)
+			(xy -0.56 0.17) (xy -0.550866 0.215922) (xy -0.524853 0.254853) (xy -0.485922 0.280866) (xy -0.44 0.29)
+			(xy 0.44 0.29) (xy 0.485922 0.280866) (xy 0.524853 0.254853) (xy 0.550866 0.215922) (xy 0.56 0.17)
+			(xy 0.56 -0.17) (xy 0.550866 -0.215922) (xy 0.524853 -0.254853) (xy 0.485922 -0.280866) (xy 0.44 -0.29)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1a1f4610-84bc-555d-9d01-9cb0881962ca")
+	)
+	(pad "1" smd rect
+		(at -0.28 0)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "ca17e182-63fa-5d62-99e6-7f54d186fe3f")
+	)
+	(pad "2" smd rect
+		(at 0.28 0)
+		(size 0.3 0.3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "a715e75c-dbdf-5264-9572-b085f9a6ddb7")
+	)
+	(embedded_fonts no)
+)

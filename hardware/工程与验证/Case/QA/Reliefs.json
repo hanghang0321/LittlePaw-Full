@@ -1,0 +1,112 @@
+{
+  "version": "A2.5",
+  "cut_coordinates": "Local CAD, panel center maps to X=Y=0. Case-to-board (x,y,z) -> (-x,-y,z+8.2).",
+  "pockets": {
+    "C118": {
+      "center_xy": [
+        14.5,
+        18.9
+      ],
+      "cutter_radius": 1.4,
+      "cut_bottom_z": -9.9,
+      "nominal_floor_thickness_above_split": 0.7
+    },
+    "C119": {
+      "center_xy": [
+        23.55,
+        0.7
+      ],
+      "cutter_radius": 1.4,
+      "cut_bottom_z": -9.9,
+      "nominal_floor_thickness_above_split": 0.7
+    },
+    "C120": {
+      "center_xy": [
+        16.0,
+        -17.35
+      ],
+      "cutter_radius": 1.4,
+      "cut_bottom_z": -9.9,
+      "nominal_floor_thickness_above_split": 0.7
+    },
+    "C121": {
+      "center_xy": [
+        -6.25,
+        -22.3
+      ],
+      "cutter_radius": 1.4,
+      "cut_bottom_z": -9.9,
+      "nominal_floor_thickness_above_split": 0.7
+    },
+    "C122": {
+      "center_xy": [
+        -20.3,
+        -11.85
+      ],
+      "cutter_radius": 1.4,
+      "cut_bottom_z": -9.9,
+      "nominal_floor_thickness_above_split": 0.7
+    },
+    "C123": {
+      "center_xy": [
+        -22.35,
+        4.1
+      ],
+      "cutter_radius": 1.4,
+      "cut_bottom_z": -9.9,
+      "nominal_floor_thickness_above_split": 0.7
+    }
+  },
+  "shapes": {
+    "02B_Rim": {
+      "volume_kept_mm3": 1580.242889,
+      "removed_mm3": 13.782341,
+      "local_removals_mm3": {
+        "C118": 2.88144,
+        "C119": 2.09164,
+        "C120": 3.59781,
+        "C121": 0.98462,
+        "C122": 1.93098,
+        "C123": 2.29584
+      },
+      "board_datum_bounds": [
+        -29.0,
+        -29.0,
+        -10.6,
+        29.0,
+        29.0,
+        -8.8
+      ],
+      "mesh_mm3": 1579.96165,
+      "rotated_x_180_for_print": false,
+      "print_z_offset": 10.6,
+      "step_sha256": "1cc6ba906b4a267ed2eeeded4a8f223014144ed47d1fdd126108acd33e718db9",
+      "stl_sha256": "00029023cfeeeaca087e4bd2a948bbaa26f7a204bfeb4c978080008a3bf2b503"
+    },
+    "02_Diffuser": {
+      "volume_kept_mm3": 7405.945944,
+      "removed_mm3": 13.782341,
+      "local_removals_mm3": {
+        "C118": 2.88144,
+        "C119": 2.09164,
+        "C120": 3.59781,
+        "C121": 0.98462,
+        "C122": 1.93098,
+        "C123": 2.29584
+      },
+      "board_datum_bounds": [
+        -29.0,
+        -29.0,
+        -16.2,
+        29.0,
+        29.0,
+        -8.8
+      ],
+      "mesh_mm3": 7404.63405,
+      "rotated_x_180_for_print": true,
+      "print_z_offset": -8.8,
+      "step_sha256": "3f6000fc0f7d5bf09579bafc61a5c8a9775d5e9eed34f3f8156d77d617b11885",
+      "stl_sha256": "0fb47c3a8c7be52136c5c1272815cec545ef5b84b18bffe791c52dd499efb9e5"
+    }
+  }
+}

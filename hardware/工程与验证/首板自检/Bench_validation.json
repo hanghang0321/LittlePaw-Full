@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic records generated locally. No device used or accepted. Input captures are not supplied.",
+  "tool_sha256": "ffc86915f288973edf1eaa7fc7539a356f17a973a07dee654631f6d698e20248",
+  "pixels_sha256": "0fd4701f432d297d27bac444e4a36a875ed5e76fc15ae2659870322a41656fa0",
+  "host_C_simulation": {
+    "complete_cycles": 2,
+    "initial_blank": true,
+    "frames": 25,
+    "decoded_bits": 4200,
+    "independently_observable_periods": 4175
+  },
+  "expected_matches": {
+    "readback": 1,
+    "timing": 5,
+    "serial": 4
+  },
+  "expected_rejections": {
+    "readback": 20,
+    "timing": 107,
+    "serial": 147
+  },
+  "checked_cli_under_python_O": true
+}

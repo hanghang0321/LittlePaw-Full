@@ -1,0 +1,9 @@
+﻿位号,拟装或比较料,C码,国内公开量快照,决定,条件或淘汰原因,商城或原厂,资料链接
+U17,MD5315,C2978504,17,维持,1 GND、2/散热片 VIN、3 输出，1.5 V。17 是公开数量，非备料承诺。,https://item.szlcsc.com/3391920.html,https://atta.szlcsc.com/upload/public/pdf/source/20210423/C2827936_C25A14D790FBA4A8A3EBFA7FCD65B728.pdf
+U17,ME6210A15PG,未锁定,未核到,只作缺货时工程备选,P 封装引脚匹配，1.5 V ±2%。500 mA 为指定条件典型点。正式替换前需核来料、压降、启动、电容及发热。C236679 属 5 V 其他料，不能填入。,https://mall.microne.com.cn/index/index/product2.html?id=2057&page_no=1,https://www.microne.com.cn/product/31.html
+U17,ME6206A15PG,C236710,1,不替换,1.5 V 档规格书第 4 页 100 mA，SOT89 允许功耗 0.5 W，且公开量更低。,https://item.szlcsc.com/236150.html,https://atta.szlcsc.com/upload/public/pdf/source/20180709/C236710_17D59B8921B23E717C74E2DD8882F2F4.pdf
+U17,SD5088A15E,C521350,60,不替换,商城额定 100 mA，缺足够降额和脚序证据。,https://item.szlcsc.com/538390.html,
+U17,AP7365-15YG-13,C5588092,0,禁止代贴,YG 版 1 OUT、2/散热片 GND、3 IN。YR 版引脚意义不同，勿混用。,https://item.szlcsc.com/6506507.html,https://atta.szlcsc.com/upload/public/pdf/source/20200529/C460403_B7088FD48B56AD294507E80F89132CD8.pdf
+D2、D4,BAV116WS-7,C459842,87000,缺货备用,原单保留 C460168。本料同厂普通级，标 TW、色带阴极，SOD-323 0.59×0.45、间距 2.11。目录可见 SMT，替换须另核贴片预览。,https://item.szlcsc.com/464404.html,https://www.diodes.com/datasheet/download/BAV116WS.pdf
+Y2,FC21M2-32.768-N07LLDT,C2905364,4027,不直接替换,7 pF 订货项。厂图仅在 12.5 pF 栏给出 ESR <80 kΩ，通用范围 <90 kΩ。,https://item.szlcsc.com/3174605.html,https://atta.szlcsc.com/upload/public/pdf/source/20220525/6991BD5A9E76B0B7CA4ACFBECB35CB49.pdf
+Y2,RND32768074,C19173057,448,不直接替换,7 pF 订货项，厂图给出 ESR 上限 120 kΩ。,https://item.szlcsc.com/20384618.html,https://atta.szlcsc.com/upload/public/pdf/source/20231030/3B33A5972BDF3B8412F4E1E0D0695B57.pdf

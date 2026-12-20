@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "filename": "LittlePaw.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "meta": {
+        "version": 2
+      },
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.1,
+        "min_connection": 0.09,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.206,
+        "min_hole_to_hole": 0.25,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.15,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.1,
+        "min_via_annular_width": 0.12,
+        "min_via_diameter": 0.45,
+        "solder_mask_to_copper_clearance": 0.09,
+        "min_silk_clearance": 0.15,
+        "max_error": 0.002
+      },
+      "rule_severities": {
+        "missing_courtyard": "warning",
+        "track_not_centered_on_via": "warning",
+        "tuning_profile_track_geometries": "warning",
+        "footprint_filters_mismatch": "warning",
+        "footprint_type_mismatch": "warning"
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1,
+        "track_width": 0.12,
+        "via_drill": 0.2,
+        "via_diameter": 0.45,
+        "diff_pair_width": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "priority": 2147483647
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  }
+}

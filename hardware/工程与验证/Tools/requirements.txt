@@ -1,0 +1,7 @@
+gerbonara==1.6.3
+shapely==2.2.0
+numpy==2.5.5
+scipy==1.18.1
+triangle==20250106
+trimesh==5.2.5
+PyMuPDF==1.28.2

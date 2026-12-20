@@ -1,0 +1,81 @@
+{
+  "size": 256784,
+  "sha256": "4112f5c4649a44fd2cbfbe289fd323cd4574187a8d357d49a1b412fbc461110b",
+  "bootloader": {
+    "offset": "0x0",
+    "size": 18912,
+    "esp32s3_dio_40MHz_16MB": true,
+    "checksum": "0x69",
+    "sha256_trailer": "50eee4c2513b25754ad67b1a4e2487f952825ba36af0a02c10e352f4dd0a5152",
+    "segments": [
+      [
+        "0x3fce2820",
+        4404
+      ],
+      [
+        "0x403c8700",
+        2800
+      ],
+      [
+        "0x403cb700",
+        11612
+      ]
+    ]
+  },
+  "table_offset": "0x8000",
+  "table_md5": "f4ad4f4538564b5d7435b62c75b69524",
+  "partitions": {
+    "nvs": [
+      1,
+      2,
+      "0x9000",
+      "0x6000"
+    ],
+    "phy_init": [
+      1,
+      1,
+      "0xf000",
+      "0x1000"
+    ],
+    "factory": [
+      0,
+      0,
+      "0x10000",
+      "0x100000"
+    ]
+  },
+  "unused_nvs_phy_ff": true,
+  "factory": {
+    "offset": "0x10000",
+    "size": 191248,
+    "esp32s3_dio_40MHz_16MB": true,
+    "checksum": "0x27",
+    "sha256_trailer": "32c5c0b951c2baf4c08bd394860545a685243f5e1ee3ac36cbf97e190ae012af",
+    "segments": [
+      [
+        "0x3c020020",
+        38752
+      ],
+      [
+        "0x3fc92800",
+        11368
+      ],
+      [
+        "0x40374000",
+        15392
+      ],
+      [
+        "0x42000020",
+        81716
+      ],
+      [
+        "0x40377c20",
+        43868
+      ],
+      [
+        "0x50000000",
+        32
+      ]
+    ]
+  }
+}

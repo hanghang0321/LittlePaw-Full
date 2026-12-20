@@ -1,0 +1,11 @@
+# Keep manufacturing data, images and GitHub downloads byte-identical.
+* -text
+*.bin binary
+*.3mf binary
+*.glb binary
+*.step binary
+*.stl binary
+*.png binary
+*.zip binary
+*.pdf binary
+*.b64 binary

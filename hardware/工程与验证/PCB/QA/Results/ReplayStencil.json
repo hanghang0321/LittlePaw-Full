@@ -1,0 +1,28 @@
+{
+  "F": {
+    "openings": 410,
+    "pads_skipped": 46,
+    "thermal_percent": {
+      "U4-57": 60.45,
+      "U5-11": 60.68
+    },
+    "minimum_paste_web_mm": 0.1745,
+    "minimum_area_ratio_at_80um": 0.937,
+    "minimum_area_ratio_at_100um": 0.75,
+    "limiting_pad": "R20-1"
+  },
+  "B": {
+    "openings": 343,
+    "pads_skipped": 28,
+    "thermal_percent": {
+      "U1-11": 86.89,
+      "U6-21": 61.11,
+      "U8-33": 60.44
+    },
+    "minimum_paste_web_mm": 0.1855,
+    "minimum_area_ratio_at_80um": 0.893,
+    "minimum_area_ratio_at_100um": 0.714,
+    "limiting_pad": "U1-1"
+  },
+  "failed": []
+}

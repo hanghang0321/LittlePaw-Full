@@ -1,0 +1,59 @@
+{
+  "records": {
+    "via": 395,
+    "SMD": 812,
+    "other_plated": 24,
+    "NPTH": 17
+  },
+  "named_nets": 183,
+  "drilled_centres": 436,
+  "max_deviation_mm": 0.0022121,
+  "missing": 0,
+  "shortened_or_NPTH_pin_names": [
+    [
+      "J2-A1/B12",
+      "A1/B"
+    ],
+    [
+      "J2-A12/B1",
+      "A12/"
+    ],
+    [
+      "H1-1",
+      ""
+    ],
+    [
+      "H2-1",
+      ""
+    ],
+    [
+      "J2-2",
+      ""
+    ],
+    [
+      "J2-2",
+      ""
+    ],
+    [
+      "H4-1",
+      ""
+    ],
+    [
+      "J2-A4/B9",
+      "A4/B"
+    ],
+    [
+      "J2-A9/B4",
+      "A9/B"
+    ]
+  ],
+  "ipc_units_mm": 0.00254,
+  "ipc_origin_CPL_mm": [
+    -1.1855,
+    -1.68667
+  ],
+  "ipc_origin_Gerber_mm": [
+    70,
+    -130
+  ]
+}

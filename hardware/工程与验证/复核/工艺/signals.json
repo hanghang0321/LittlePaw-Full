@@ -1,0 +1,2075 @@
+{
+  "signals": {
+    "D_N": {
+      "signal_net": "D_N",
+      "trace_length_by_layer_mm": {
+        "1": 30.54802,
+        "3": 19.26688
+      },
+      "pad_pair_lengths": {
+        "J2-A7>J2-B7": {
+          "xy_mm": 2.96811,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 2.96811
+        },
+        "J2-A7>P1-5": {
+          "xy_mm": 43.30383,
+          "z_estimate_mm": 2.29,
+          "overall_estimate_mm": 45.59383
+        },
+        "J2-A7>R24-2": {
+          "xy_mm": 28.04336,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 28.04336
+        },
+        "J2-A7>U16-4": {
+          "xy_mm": 35.83909,
+          "z_estimate_mm": 2.18,
+          "overall_estimate_mm": 38.01909
+        },
+        "J2-B7>P1-5": {
+          "xy_mm": 42.12572,
+          "z_estimate_mm": 2.29,
+          "overall_estimate_mm": 44.41572
+        },
+        "J2-B7>R24-2": {
+          "xy_mm": 26.86525,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 26.86525
+        },
+        "J2-B7>U16-4": {
+          "xy_mm": 34.66098,
+          "z_estimate_mm": 2.18,
+          "overall_estimate_mm": 36.84098
+        },
+        "P1-5>R24-2": {
+          "xy_mm": 23.73998,
+          "z_estimate_mm": 2.29,
+          "overall_estimate_mm": 26.02998
+        },
+        "P1-5>U16-4": {
+          "xy_mm": 10.34036,
+          "z_estimate_mm": 2.29,
+          "overall_estimate_mm": 12.63036
+        },
+        "R24-2>U16-4": {
+          "xy_mm": 16.27523,
+          "z_estimate_mm": 2.18,
+          "overall_estimate_mm": 18.45523
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 30.54802,
+          "widths": [
+            0.15
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 28.06416,
+                "D_N": 0.75589,
+                "AGND": 0.96781
+              },
+              "void_mm": 0.76016,
+              "gnd_pct": 91.9,
+              "over_gnd_or_3v3_pct": 91.9,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  1.37631,
+                  [
+                    103.39,
+                    106.49
+                  ],
+                  [
+                    102.52977,
+                    105.97369
+                  ]
+                ],
+                [
+                  0.66538,
+                  [
+                    108.525,
+                    97.995
+                  ],
+                  [
+                    108.76215,
+                    98.56215
+                  ]
+                ],
+                [
+                  0.23335,
+                  [
+                    108.525,
+                    97.995
+                  ],
+                  [
+                    108.69,
+                    98.16
+                  ]
+                ],
+                [
+                  0.20881,
+                  [
+                    108.525,
+                    97.78619
+                  ],
+                  [
+                    108.525,
+                    97.995
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 3
+        },
+        "In2.Cu": {
+          "centerline_mm": 19.26688,
+          "widths": [
+            0.15
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 7.90079,
+                "D_N": 1.57084,
+                "AGND": 8.87432
+              },
+              "void_mm": 0.92093,
+              "gnd_pct": 41.0,
+              "over_gnd_or_3v3_pct": 41.0,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  10.95759,
+                  [
+                    103.98249,
+                    104.52015
+                  ],
+                  [
+                    105.08,
+                    113.82
+                  ]
+                ],
+                [
+                  0.4085,
+                  [
+                    108.69,
+                    98.16
+                  ],
+                  [
+                    108.69,
+                    98.5685
+                  ]
+                ]
+              ]
+            },
+            "B.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 2.21415,
+                "3V3": 0.1,
+                "GPIO42": 0.14935,
+                "BL_PWM": 0.11,
+                "GPIO3": 0.11,
+                "CAM_D5": 0.1,
+                "CAM_D4": 0.11,
+                "PA_INL-": 0.33,
+                "PA_INL+": 0.55,
+                "unconnected-(U7-NC-Pad2)": 0.37432,
+                "NetR30_1": 0.45965,
+                "D_N": 1.57084,
+                "NetC40_2": 0.38514,
+                "OUTP": 0.59846,
+                "CAM_D7": 0.15561,
+                "SPID": 0.18279
+              },
+              "void_mm": 11.76657,
+              "gnd_pct": 11.5,
+              "over_gnd_or_3v3_pct": 12.0,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  16.33737,
+                  [
+                    107.7855,
+                    100.71501
+                  ],
+                  [
+                    105.08,
+                    113.82
+                  ]
+                ],
+                [
+                  0.44757,
+                  [
+                    108.69,
+                    98.16
+                  ],
+                  [
+                    108.69,
+                    98.60757
+                  ]
+                ],
+                [
+                  0.26779,
+                  [
+                    108.69,
+                    98.65721
+                  ],
+                  [
+                    108.69,
+                    98.925
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 3
+        }
+      },
+      "transition_ground": [
+        {
+          "signal_via": [
+            102.52977,
+            105.97369
+          ],
+          "nearest_gnd_vias": [
+            [
+              2.30631,
+              [
+                104.57333,
+                104.9046
+              ]
+            ],
+            [
+              4.51743,
+              [
+                106.92625,
+                104.93532
+              ]
+            ],
+            [
+              4.6061,
+              [
+                106.53409,
+                108.25
+              ]
+            ]
+          ]
+        },
+        {
+          "signal_via": [
+            108.69,
+            98.16
+          ],
+          "nearest_gnd_vias": [
+            [
+              1.28103,
+              [
+                107.412,
+                98.072
+              ]
+            ],
+            [
+              2.22659,
+              [
+                110.90779,
+                98.35779
+              ]
+            ],
+            [
+              2.84621,
+              [
+                106.726,
+                96.1
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "D_P": {
+      "signal_net": "D_P",
+      "trace_length_by_layer_mm": {
+        "1": 31.20759,
+        "3": 19.57896
+      },
+      "pad_pair_lengths": {
+        "J2-A6>J2-B6": {
+          "xy_mm": 2.82811,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 2.82811
+        },
+        "J2-A6>P1-7": {
+          "xy_mm": 45.74838,
+          "z_estimate_mm": 2.29,
+          "overall_estimate_mm": 48.03838
+        },
+        "J2-A6>R29-2": {
+          "xy_mm": 29.41796,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 29.41796
+        },
+        "J2-A6>U16-5": {
+          "xy_mm": 39.71646,
+          "z_estimate_mm": 2.18,
+          "overall_estimate_mm": 41.89646
+        },
+        "J2-B6>P1-7": {
+          "xy_mm": 42.92027,
+          "z_estimate_mm": 2.29,
+          "overall_estimate_mm": 45.21027
+        },
+        "J2-B6>R29-2": {
+          "xy_mm": 26.58984,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 26.58984
+        },
+        "J2-B6>U16-5": {
+          "xy_mm": 36.88835,
+          "z_estimate_mm": 2.18,
+          "overall_estimate_mm": 39.06835
+        },
+        "P1-7>R29-2": {
+          "xy_mm": 23.33084,
+          "z_estimate_mm": 2.29,
+          "overall_estimate_mm": 25.62084
+        },
+        "P1-7>U16-5": {
+          "xy_mm": 9.23084,
+          "z_estimate_mm": 2.29,
+          "overall_estimate_mm": 11.52084
+        },
+        "R29-2>U16-5": {
+          "xy_mm": 17.29892,
+          "z_estimate_mm": 2.18,
+          "overall_estimate_mm": 19.47892
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 31.20759,
+          "widths": [
+            0.15
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 28.52816,
+                "D_P": 0.74329,
+                "AGND": 1.1291
+              },
+              "void_mm": 0.80704,
+              "gnd_pct": 91.4,
+              "over_gnd_or_3v3_pct": 91.4,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  1.53796,
+                  [
+                    103.39,
+                    106.89
+                  ],
+                  [
+                    101.882,
+                    107.14
+                  ]
+                ],
+                [
+                  0.55648,
+                  [
+                    108.225,
+                    97.89852
+                  ],
+                  [
+                    108.225,
+                    98.455
+                  ]
+                ],
+                [
+                  0.25167,
+                  [
+                    108.05437,
+                    98.27
+                  ],
+                  [
+                    108.225,
+                    98.455
+                  ]
+                ],
+                [
+                  0.18648,
+                  [
+                    108.225,
+                    98.455
+                  ],
+                  [
+                    108.24372,
+                    98.63372
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 3
+        },
+        "In2.Cu": {
+          "centerline_mm": 19.57896,
+          "widths": [
+            0.15
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 7.10887,
+                "D_P": 1.67243,
+                "AGND": 9.78725
+              },
+              "void_mm": 1.01041,
+              "gnd_pct": 36.3,
+              "over_gnd_or_3v3_pct": 36.3,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  12.06157,
+                  [
+                    103.8055,
+                    104.02869
+                  ],
+                  [
+                    102.54,
+                    113.82
+                  ]
+                ],
+                [
+                  0.40852,
+                  [
+                    108.05437,
+                    98.27
+                  ],
+                  [
+                    108.05056,
+                    98.6785
+                  ]
+                ]
+              ]
+            },
+            "B.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 1.4938,
+                "3V3": 0.1,
+                "GPIO42": 0.11,
+                "BL_PWM": 0.11,
+                "ESP32_SCL": 0.15556,
+                "GPIO3": 0.11,
+                "CAM_D5": 0.1,
+                "CAM_D4": 0.11,
+                "PA_INL-": 0.4589,
+                "PA_INL+": 0.87606,
+                "D_P": 1.67243,
+                "unconnected-(U7-NC-Pad2)": 0.64865,
+                "OUTN": 0.65587,
+                "OUTP": 0.18167,
+                "CAM_D7": 0.15527,
+                "NetC75_1": 0.23466,
+                "SPID": 0.1824
+              },
+              "void_mm": 12.22369,
+              "gnd_pct": 7.6,
+              "over_gnd_or_3v3_pct": 8.1,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  17.67964,
+                  [
+                    107.7855,
+                    100.06355
+                  ],
+                  [
+                    102.54,
+                    113.82
+                  ]
+                ],
+                [
+                  0.40552,
+                  [
+                    108.05437,
+                    98.27
+                  ],
+                  [
+                    108.05059,
+                    98.6755
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 3
+        }
+      },
+      "transition_ground": [
+        {
+          "signal_via": [
+            101.882,
+            107.14
+          ],
+          "nearest_gnd_vias": [
+            [
+              3.49861,
+              [
+                104.57333,
+                104.9046
+              ]
+            ],
+            [
+              4.78268,
+              [
+                106.53409,
+                108.25
+              ]
+            ],
+            [
+              5.505,
+              [
+                106.92625,
+                104.93532
+              ]
+            ]
+          ]
+        },
+        {
+          "signal_via": [
+            108.05437,
+            98.27
+          ],
+          "nearest_gnd_vias": [
+            [
+              0.67219,
+              [
+                107.412,
+                98.072
+              ]
+            ],
+            [
+              2.5443,
+              [
+                106.726,
+                96.1
+              ]
+            ],
+            [
+              2.85477,
+              [
+                110.90779,
+                98.35779
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "D'_N": {
+      "signal_net": "D'_N",
+      "trace_length_by_layer_mm": {
+        "1": 2.50907
+      },
+      "pad_pair_lengths": {
+        "R24-1>U4-25": {
+          "xy_mm": 2.50907,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 2.50907
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 2.50907,
+          "widths": [
+            0.15
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 2.50907
+              },
+              "void_mm": 0.0,
+              "gnd_pct": 100.0,
+              "over_gnd_or_3v3_pct": 100.0,
+              "non_gnd_runs_mm_CAD_xy": []
+            }
+          },
+          "nearby_ground_drills": 2
+        }
+      },
+      "transition_ground": []
+    },
+    "D'_P": {
+      "signal_net": "D'_P",
+      "trace_length_by_layer_mm": {
+        "1": 2.50957
+      },
+      "pad_pair_lengths": {
+        "R29-1>U4-26": {
+          "xy_mm": 2.50957,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 2.50957
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 2.50957,
+          "widths": [
+            0.15
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 2.50957
+              },
+              "void_mm": 0.0,
+              "gnd_pct": 100.0,
+              "over_gnd_or_3v3_pct": 100.0,
+              "non_gnd_runs_mm_CAD_xy": []
+            }
+          },
+          "nearby_ground_drills": 1
+        }
+      },
+      "transition_ground": []
+    },
+    "LNA_IN": {
+      "signal_net": "LNA_IN",
+      "trace_length_by_layer_mm": {
+        "1": 2.01253
+      },
+      "pad_pair_lengths": {
+        "C13-2>R20-1": {
+          "xy_mm": 0.74882,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 0.74882
+        },
+        "C13-2>U4-1": {
+          "xy_mm": 1.26371,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 1.26371
+        },
+        "R20-1>U4-1": {
+          "xy_mm": 2.01253,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 2.01253
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 2.01253,
+          "widths": [
+            0.16
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 2.01253
+              },
+              "void_mm": 0.0,
+              "gnd_pct": 100.0,
+              "over_gnd_or_3v3_pct": 100.0,
+              "non_gnd_runs_mm_CAD_xy": []
+            }
+          },
+          "nearby_ground_drills": 5
+        }
+      },
+      "transition_ground": []
+    },
+    "NetC12_2": {
+      "signal_net": "NetC12_2",
+      "trace_length_by_layer_mm": {
+        "1": 1.8691
+      },
+      "pad_pair_lengths": {
+        "C12-2>R19-1": {
+          "xy_mm": 1.11859,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 1.11859
+        },
+        "C12-2>R20-2": {
+          "xy_mm": 0.75051,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 0.75051
+        },
+        "R19-1>R20-2": {
+          "xy_mm": 1.8691,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 1.8691
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 1.8691,
+          "widths": [
+            0.16
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 1.8691
+              },
+              "void_mm": 0.0,
+              "gnd_pct": 100.0,
+              "over_gnd_or_3v3_pct": 100.0,
+              "non_gnd_runs_mm_CAD_xy": []
+            }
+          },
+          "nearby_ground_drills": 8
+        }
+      },
+      "transition_ground": []
+    },
+    "NetJ5_1": {
+      "signal_net": "NetJ5_1",
+      "trace_length_by_layer_mm": {
+        "1": 4.67295
+      },
+      "pad_pair_lengths": {
+        "J5-1>L9-2": {
+          "xy_mm": 4.67295,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 4.67295
+        },
+        "J5-1>R19-2": {
+          "xy_mm": 3.92295,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 3.92295
+        },
+        "L9-2>R19-2": {
+          "xy_mm": 0.75,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 0.75
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 4.67295,
+          "widths": [
+            0.16
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 1.15295
+              },
+              "void_mm": 3.52,
+              "gnd_pct": 24.7,
+              "over_gnd_or_3v3_pct": 24.7,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  3.52,
+                  [
+                    121.66323,
+                    109.37952
+                  ],
+                  [
+                    125.01096,
+                    110.46724
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 3
+        }
+      },
+      "transition_ground": []
+    },
+    "NetJ4_2": {
+      "signal_net": "NetJ4_2",
+      "trace_length_by_layer_mm": {
+        "1": 5.18756
+      },
+      "pad_pair_lengths": {
+        "J4-2>R19-3": {
+          "xy_mm": 5.18756,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 5.18756
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 5.18756,
+          "widths": [
+            0.16,
+            0.17
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 5.18756
+              },
+              "void_mm": 0.0,
+              "gnd_pct": 100.0,
+              "over_gnd_or_3v3_pct": 100.0,
+              "non_gnd_runs_mm_CAD_xy": []
+            }
+          },
+          "nearby_ground_drills": 12
+        }
+      },
+      "transition_ground": []
+    },
+    "SPICLK": {
+      "signal_net": "SPICLK",
+      "trace_length_by_layer_mm": {
+        "1": 1.60178,
+        "4": 11.52188
+      },
+      "pad_pair_lengths": {
+        "U3-6>U4-33": {
+          "xy_mm": 13.12366,
+          "z_estimate_mm": 1.2,
+          "overall_estimate_mm": 14.32366
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 1.60178,
+          "widths": [
+            0.135
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 1.19242,
+                "SPICLK": 0.22498
+              },
+              "void_mm": 0.18438,
+              "gnd_pct": 74.4,
+              "over_gnd_or_3v3_pct": 74.4,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  0.40936,
+                  [
+                    108.73756,
+                    104.48047
+                  ],
+                  [
+                    108.43,
+                    104.21033
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 3
+        },
+        "B.Cu": {
+          "centerline_mm": 11.52188,
+          "widths": [
+            0.135
+          ],
+          "reference": {
+            "In2.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 3.53973,
+                "GPIO7": 0.15556,
+                "BL_PWM": 0.11,
+                "I2S_MCLK": 0.11,
+                "I2S_SCLK": 0.14278,
+                "I2S_ASDOUT": 0.11,
+                "GPIO9": 0.11,
+                "I2S_DSDIN": 0.15556,
+                "CAM_PWDN": 0.11,
+                "I2S_LRCK": 0.11,
+                "CAM_D7": 0.11,
+                "CAM_D2": 0.15556,
+                "SPICLK": 0.225
+              },
+              "void_mm": 6.37769,
+              "gnd_pct": 30.7,
+              "over_gnd_or_3v3_pct": 30.7,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  7.03883,
+                  [
+                    108.92,
+                    99.93024
+                  ],
+                  [
+                    109.665,
+                    93.2
+                  ]
+                ],
+                [
+                  0.52433,
+                  [
+                    108.64976,
+                    102.84024
+                  ],
+                  [
+                    108.92,
+                    102.42785
+                  ]
+                ],
+                [
+                  0.41899,
+                  [
+                    108.43,
+                    104.21033
+                  ],
+                  [
+                    108.43,
+                    103.79134
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 3
+        }
+      },
+      "transition_ground": [
+        {
+          "signal_via": [
+            108.43,
+            104.21033
+          ],
+          "nearest_gnd_vias": [
+            [
+              0.93525,
+              [
+                107.782,
+                103.53595
+              ]
+            ],
+            [
+              1.6694,
+              [
+                106.92625,
+                104.93532
+              ]
+            ],
+            [
+              2.31342,
+              [
+                110.6856,
+                104.72431
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "SPICS0": {
+      "signal_net": "SPICS0",
+      "trace_length_by_layer_mm": {
+        "1": 1.89728,
+        "4": 3.84707
+      },
+      "pad_pair_lengths": {
+        "U3-1>U4-32": {
+          "xy_mm": 5.74436,
+          "z_estimate_mm": 1.2,
+          "overall_estimate_mm": 6.94436
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 1.89728,
+          "widths": [
+            0.13
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 1.4884,
+                "SPICS0": 0.22499
+              },
+              "void_mm": 0.18389,
+              "gnd_pct": 78.4,
+              "over_gnd_or_3v3_pct": 78.4,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  0.40889,
+                  [
+                    110.96221,
+                    103.7593
+                  ],
+                  [
+                    111.26363,
+                    103.483
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 3
+        },
+        "B.Cu": {
+          "centerline_mm": 3.84707,
+          "widths": [
+            0.13
+          ],
+          "reference": {
+            "In2.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GPIO7": 0.14869,
+                "3V3": 2.5237,
+                "SPICS0": 0.225
+              },
+              "void_mm": 0.94968,
+              "gnd_pct": 0.0,
+              "over_gnd_or_3v3_pct": 65.6,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  3.84707,
+                  [
+                    111.26363,
+                    103.483
+                  ],
+                  [
+                    112.205,
+                    100.0
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 4
+        }
+      },
+      "transition_ground": [
+        {
+          "signal_via": [
+            111.26363,
+            103.483
+          ],
+          "nearest_gnd_vias": [
+            [
+              0.71026,
+              [
+                111.96935,
+                103.40286
+              ]
+            ],
+            [
+              1.3693,
+              [
+                110.6856,
+                104.72431
+              ]
+            ],
+            [
+              1.89498,
+              [
+                113.15691,
+                103.403
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "SPID": {
+      "signal_net": "SPID",
+      "trace_length_by_layer_mm": {
+        "1": 2.15494,
+        "4": 13.01753
+      },
+      "pad_pair_lengths": {
+        "U3-5>U4-35": {
+          "xy_mm": 15.17247,
+          "z_estimate_mm": 1.2,
+          "overall_estimate_mm": 16.37247
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 2.15494,
+          "widths": [
+            0.13
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 1.18273,
+                "SPID": 0.225
+              },
+              "void_mm": 0.74721,
+              "gnd_pct": 54.9,
+              "over_gnd_or_3v3_pct": 54.9,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  0.56371,
+                  [
+                    109.01443,
+                    105.713
+                  ],
+                  [
+                    108.55302,
+                    105.46602
+                  ]
+                ],
+                [
+                  0.4085,
+                  [
+                    108.24885,
+                    105.16185
+                  ],
+                  [
+                    107.96,
+                    104.873
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 4
+        },
+        "B.Cu": {
+          "centerline_mm": 13.01753,
+          "widths": [
+            0.13
+          ],
+          "reference": {
+            "In2.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GPIO7": 0.75856,
+                "BL_PWM": 0.15556,
+                "I2S_MCLK": 0.15556,
+                "I2S_ASDOUT": 0.15556,
+                "GPIO9": 0.15556,
+                "I2S_DSDIN": 0.11,
+                "CAM_PWDN": 0.15556,
+                "I2S_LRCK": 0.13755,
+                "D_P": 0.21046,
+                "D_N": 0.21091,
+                "CAM_D7": 0.11,
+                "CAM_D6": 0.18131,
+                "SPID": 0.225,
+                "CAM_D2": 0.15556
+              },
+              "void_mm": 10.14038,
+              "gnd_pct": 0.0,
+              "over_gnd_or_3v3_pct": 0.0,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  13.01753,
+                  [
+                    107.96,
+                    104.873
+                  ],
+                  [
+                    108.395,
+                    93.2
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 4
+        }
+      },
+      "transition_ground": [
+        {
+          "signal_via": [
+            107.96,
+            104.873
+          ],
+          "nearest_gnd_vias": [
+            [
+              1.03563,
+              [
+                106.92625,
+                104.93532
+              ]
+            ],
+            [
+              1.34885,
+              [
+                107.782,
+                103.53595
+              ]
+            ],
+            [
+              2.72965,
+              [
+                110.6856,
+                104.72431
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "SPIHD": {
+      "signal_net": "SPIHD",
+      "trace_length_by_layer_mm": {
+        "1": 2.60838,
+        "4": 8.61805
+      },
+      "pad_pair_lengths": {
+        "U3-7>U4-30": {
+          "xy_mm": 11.22643,
+          "z_estimate_mm": 1.2,
+          "overall_estimate_mm": 12.42643
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 2.60838,
+          "widths": [
+            0.12,
+            0.13
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 1.93431,
+                "SPIHD": 0.225
+              },
+              "void_mm": 0.44907,
+              "gnd_pct": 74.2,
+              "over_gnd_or_3v3_pct": 74.2,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  0.41046,
+                  [
+                    110.18299,
+                    101.9485
+                  ],
+                  [
+                    110.14296,
+                    101.54
+                  ]
+                ],
+                [
+                  0.26361,
+                  [
+                    110.3237,
+                    103.38458
+                  ],
+                  [
+                    110.298,
+                    103.12222
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 1
+        },
+        "B.Cu": {
+          "centerline_mm": 8.61805,
+          "widths": [
+            0.13
+          ],
+          "reference": {
+            "In2.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "BL_PWM": 0.11,
+                "I2S_MCLK": 0.11,
+                "I2S_SCLK": 0.11,
+                "I2S_ASDOUT": 0.11,
+                "GPIO9": 0.11,
+                "I2S_DSDIN": 0.15556,
+                "CAM_PWDN": 0.11,
+                "I2S_LRCK": 0.11,
+                "GPIO8": 0.11,
+                "CAM_D2": 0.13869,
+                "VDD_SPI": 0.30991,
+                "SPIHD": 0.22498
+              },
+              "void_mm": 6.90891,
+              "gnd_pct": 0.0,
+              "over_gnd_or_3v3_pct": 0.0,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  8.61805,
+                  [
+                    110.14296,
+                    101.54
+                  ],
+                  [
+                    110.935,
+                    93.2
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 1
+        }
+      },
+      "transition_ground": [
+        {
+          "signal_via": [
+            110.14296,
+            101.54
+          ],
+          "nearest_gnd_vias": [
+            [
+              1.86848,
+              [
+                108.27665,
+                101.45
+              ]
+            ],
+            [
+              2.60882,
+              [
+                111.96935,
+                103.40286
+              ]
+            ],
+            [
+              3.09159,
+              [
+                107.782,
+                103.53595
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "SPIQ": {
+      "signal_net": "SPIQ",
+      "trace_length_by_layer_mm": {
+        "1": 0.81644,
+        "4": 6.13212
+      },
+      "pad_pair_lengths": {
+        "U3-2>U4-34": {
+          "xy_mm": 6.94857,
+          "z_estimate_mm": 1.2,
+          "overall_estimate_mm": 8.14857
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 0.81644,
+          "widths": [
+            0.13
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 0.40793,
+                "SPIQ": 0.22499
+              },
+              "void_mm": 0.18352,
+              "gnd_pct": 50.0,
+              "over_gnd_or_3v3_pct": 50.0,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  0.40851,
+                  [
+                    109.35907,
+                    105.31251
+                  ],
+                  [
+                    108.95057,
+                    105.3092
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 2
+        },
+        "B.Cu": {
+          "centerline_mm": 6.13212,
+          "widths": [
+            0.13
+          ],
+          "reference": {
+            "In2.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GPIO7": 0.11,
+                "3V3": 2.23103,
+                "CAM_D7": 0.11,
+                "SPIQ": 0.225,
+                "VDD_SPI": 0.17874
+              },
+              "void_mm": 3.27735,
+              "gnd_pct": 0.0,
+              "over_gnd_or_3v3_pct": 36.4,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  6.13212,
+                  [
+                    108.95057,
+                    105.3092
+                  ],
+                  [
+                    110.935,
+                    100.0
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 1
+        }
+      },
+      "transition_ground": [
+        {
+          "signal_via": [
+            108.95057,
+            105.3092
+          ],
+          "nearest_gnd_vias": [
+            [
+              1.8101,
+              [
+                110.657,
+                105.913
+              ]
+            ],
+            [
+              1.83096,
+              [
+                110.6856,
+                104.72431
+              ]
+            ],
+            [
+              2.05856,
+              [
+                106.92625,
+                104.93532
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "SPIWP": {
+      "signal_net": "SPIWP",
+      "trace_length_by_layer_mm": {
+        "1": 1.02783,
+        "4": 4.09816
+      },
+      "pad_pair_lengths": {
+        "U3-3>U4-31": {
+          "xy_mm": 5.12599,
+          "z_estimate_mm": 1.2,
+          "overall_estimate_mm": 6.32599
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 1.02783,
+          "widths": [
+            0.13
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 0.61933,
+                "SPIWP": 0.225
+              },
+              "void_mm": 0.1835,
+              "gnd_pct": 60.3,
+              "over_gnd_or_3v3_pct": 60.3,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  0.4085,
+                  [
+                    109.16885,
+                    104.06185
+                  ],
+                  [
+                    108.88,
+                    103.773
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 2
+        },
+        "B.Cu": {
+          "centerline_mm": 4.09816,
+          "widths": [
+            0.13
+          ],
+          "reference": {
+            "In2.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 0.26763,
+                "GPIO7": 0.61147,
+                "CAM_D7": 0.11,
+                "SPIWP": 0.225,
+                "VDD_SPI": 0.38404
+              },
+              "void_mm": 2.50002,
+              "gnd_pct": 6.5,
+              "over_gnd_or_3v3_pct": 6.5,
+              "non_gnd_runs_mm_CAD_xy": [
+                [
+                  3.42203,
+                  [
+                    108.93171,
+                    103.11829
+                  ],
+                  [
+                    109.665,
+                    100.0
+                  ]
+                ],
+                [
+                  0.4085,
+                  [
+                    108.88,
+                    103.773
+                  ],
+                  [
+                    108.88,
+                    103.3645
+                  ]
+                ]
+              ]
+            }
+          },
+          "nearby_ground_drills": 2
+        }
+      },
+      "transition_ground": [
+        {
+          "signal_via": [
+            108.88,
+            103.773
+          ],
+          "nearest_gnd_vias": [
+            [
+              1.1233,
+              [
+                107.782,
+                103.53595
+              ]
+            ],
+            [
+              2.04088,
+              [
+                110.6856,
+                104.72431
+              ]
+            ],
+            [
+              2.27335,
+              [
+                106.92625,
+                104.93532
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "XTALP": {
+      "signal_net": "XTALP",
+      "trace_length_by_layer_mm": {
+        "1": 2.77624
+      },
+      "pad_pair_lengths": {
+        "L3-1>U4-54": {
+          "xy_mm": 2.77624,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 2.77624
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 2.77624,
+          "widths": [
+            0.15
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 2.77624
+              },
+              "void_mm": 0.0,
+              "gnd_pct": 100.0,
+              "over_gnd_or_3v3_pct": 100.0,
+              "non_gnd_runs_mm_CAD_xy": []
+            }
+          },
+          "nearby_ground_drills": 1
+        }
+      },
+      "transition_ground": []
+    },
+    "XTALN": {
+      "signal_net": "XTALN",
+      "trace_length_by_layer_mm": {
+        "1": 4.01971
+      },
+      "pad_pair_lengths": {
+        "C15-2>U4-53": {
+          "xy_mm": 3.0812,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 3.0812
+        },
+        "C15-2>Y1-1": {
+          "xy_mm": 2.04361,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 2.04361
+        },
+        "U4-53>Y1-1": {
+          "xy_mm": 2.91461,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 2.91461
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 4.01971,
+          "widths": [
+            0.15
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 4.01971
+              },
+              "void_mm": 0.0,
+              "gnd_pct": 100.0,
+              "over_gnd_or_3v3_pct": 100.0,
+              "non_gnd_runs_mm_CAD_xy": []
+            }
+          },
+          "nearby_ground_drills": 2
+        }
+      },
+      "transition_ground": []
+    },
+    "NetC14_2": {
+      "signal_net": "NetC14_2",
+      "trace_length_by_layer_mm": {
+        "1": 2.897
+      },
+      "pad_pair_lengths": {
+        "C14-2>L3-2": {
+          "xy_mm": 2.897,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 2.897
+        },
+        "C14-2>Y1-3": {
+          "xy_mm": 1.03107,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 1.03107
+        },
+        "L3-2>Y1-3": {
+          "xy_mm": 1.86593,
+          "z_estimate_mm": 0.0,
+          "overall_estimate_mm": 1.86593
+        }
+      },
+      "projection": {
+        "F.Cu": {
+          "centerline_mm": 2.897,
+          "widths": [
+            0.15
+          ],
+          "reference": {
+            "In1.Cu": {
+              "same_layer_as_signal": false,
+              "projected_net_mm": {
+                "GND": 2.897
+              },
+              "void_mm": 0.0,
+              "gnd_pct": 100.0,
+              "over_gnd_or_3v3_pct": 100.0,
+              "non_gnd_runs_mm_CAD_xy": []
+            }
+          },
+          "nearby_ground_drills": 1
+        }
+      },
+      "transition_ground": []
+    }
+  },
+  "method": "nominal exposed copper, pre-drill projections. CAD coordinate origin. Via z 0.11/0.98/0.11 mm estimated for 1.2 mm board.",
+  "USB_pair": {
+    "connector": {
+      "parallel_overlap_gap_0p12_to_0p18": 20.50029,
+      "overlap_by_layer_and_gap": [
+        [
+          1,
+          0.15,
+          20.50029
+        ],
+        [
+          1,
+          0.25,
+          0.48
+        ],
+        [
+          1,
+          0.27,
+          1.03379
+        ],
+        [
+          1,
+          0.31,
+          1.936
+        ],
+        [
+          1,
+          0.35,
+          0.895
+        ],
+        [
+          1,
+          0.5,
+          0.00707
+        ],
+        [
+          1,
+          0.53,
+          0.30406
+        ],
+        [
+          3,
+          0.24,
+          4.55
+        ],
+        [
+          3,
+          0.29,
+          0.45255
+        ],
+        [
+          3,
+          0.32,
+          8.25484
+        ],
+        [
+          3,
+          0.49,
+          1.54
+        ],
+        [
+          3,
+          0.78,
+          0.00141
+        ]
+      ]
+    },
+    "chip": {
+      "parallel_overlap_gap_0p12_to_0p18": 0.0,
+      "overlap_by_layer_and_gap": [
+        [
+          1,
+          0.25,
+          2.263
+        ]
+      ]
+    }
+  },
+  "antenna_clearance": {
+    "F.Cu": [
+      {
+        "name": "J5 antenna clearance - F.Cu",
+        "area_mm2": 50.4096,
+        "projected_copper_mm2": [
+          [
+            "GND",
+            0.0
+          ],
+          [
+            "NetJ5_1",
+            2.0032
+          ],
+          [
+            "unconnected-(J5-NC-Pad2)",
+            1.6
+          ]
+        ],
+        "corners": [
+          [
+            127.86617,
+            113.32964
+          ],
+          [
+            130.05401,
+            106.59616
+          ],
+          [
+            123.28249,
+            104.39596
+          ],
+          [
+            121.09465,
+            111.12944
+          ]
+        ]
+      }
+    ],
+    "B.Cu": [
+      {
+        "name": "J5 antenna clearance - B.Cu",
+        "area_mm2": 50.4096,
+        "projected_copper_mm2": [
+          [
+            "GND",
+            0.0
+          ]
+        ],
+        "corners": [
+          [
+            127.86617,
+            113.32964
+          ],
+          [
+            130.05401,
+            106.59616
+          ],
+          [
+            123.28249,
+            104.39596
+          ],
+          [
+            121.09465,
+            111.12944
+          ]
+        ]
+      }
+    ],
+    "In1.Cu": [
+      {
+        "name": "J5 antenna clearance - In1.Cu",
+        "area_mm2": 50.4096,
+        "projected_copper_mm2": [
+          [
+            "GND",
+            0.0
+          ]
+        ],
+        "corners": [
+          [
+            127.86617,
+            113.32964
+          ],
+          [
+            130.05401,
+            106.59616
+          ],
+          [
+            123.28249,
+            104.39596
+          ],
+          [
+            121.09465,
+            111.12944
+          ]
+        ]
+      }
+    ],
+    "In2.Cu": [
+      {
+        "name": "J5 antenna clearance - In2.Cu",
+        "area_mm2": 50.4096,
+        "projected_copper_mm2": [
+          [
+            "3V3",
+            0.0
+          ]
+        ],
+        "corners": [
+          [
+            127.86617,
+            113.32964
+          ],
+          [
+            130.05401,
+            106.59616
+          ],
+          [
+            123.28249,
+            104.39596
+          ],
+          [
+            121.09465,
+            111.12944
+          ]
+        ]
+      }
+    ]
+  },
+  "USB_common_GND": [
+    {
+      "D_P": [
+        101.882,
+        107.14
+      ],
+      "D_N": [
+        102.52977,
+        105.97369
+      ],
+      "nearest_common_ground": [
+        104.57333,
+        104.9046
+      ],
+      "distance_plus_minus": [
+        3.49861,
+        2.30631
+      ],
+      "ground_local_by_layer": {
+        "F.Cu": {
+          "continuous_GND_area_within_2mm": 2.0149,
+          "pads_within_2mm": [],
+          "center_to_nearest_other_net_mm": [
+            0.3269,
+            "CAM_XCLK"
+          ],
+          "via_only": false
+        },
+        "In1.Cu": {
+          "continuous_GND_area_within_2mm": 3.91962,
+          "pads_within_2mm": [],
+          "center_to_nearest_other_net_mm": [
+            0.4025,
+            "CAM_D0"
+          ],
+          "via_only": false
+        },
+        "In2.Cu": {
+          "continuous_GND_area_within_2mm": 0.15903,
+          "pads_within_2mm": [],
+          "center_to_nearest_other_net_mm": [
+            0.4025,
+            "CAM_VSYNC"
+          ],
+          "via_only": true
+        },
+        "B.Cu": {
+          "continuous_GND_area_within_2mm": 0.52781,
+          "pads_within_2mm": [],
+          "center_to_nearest_other_net_mm": [
+            0.4025,
+            "CAM_D0"
+          ],
+          "via_only": false
+        }
+      }
+    },
+    {
+      "D_P": [
+        108.05437,
+        98.27
+      ],
+      "D_N": [
+        108.69,
+        98.16
+      ],
+      "nearest_common_ground": [
+        107.412,
+        98.072
+      ],
+      "distance_plus_minus": [
+        0.67219,
+        1.28103
+      ],
+      "ground_local_by_layer": {
+        "F.Cu": {
+          "continuous_GND_area_within_2mm": 2.65087,
+          "pads_within_2mm": [
+            "J3-0"
+          ],
+          "center_to_nearest_other_net_mm": [
+            0.35,
+            "CAM_D6"
+          ],
+          "via_only": false
+        },
+        "In1.Cu": {
+          "continuous_GND_area_within_2mm": 9.98897,
+          "pads_within_2mm": [],
+          "center_to_nearest_other_net_mm": [
+            0.40444,
+            "CAM_D7"
+          ],
+          "via_only": false
+        },
+        "In2.Cu": {
+          "continuous_GND_area_within_2mm": 0.15903,
+          "pads_within_2mm": [],
+          "center_to_nearest_other_net_mm": [
+            0.40444,
+            "CAM_D7"
+          ],
+          "via_only": true
+        },
+        "B.Cu": {
+          "continuous_GND_area_within_2mm": 1.41702,
+          "pads_within_2mm": [],
+          "center_to_nearest_other_net_mm": [
+            0.34,
+            "SPID"
+          ],
+          "via_only": false
+        }
+      }
+    }
+  ],
+  "C13_stub": {
+    "land_center": [
+      117.8307,
+      109.0779
+    ],
+    "via_center": [
+      117.8307,
+      109.8439
+    ],
+    "free_start": [
+      117.8307,
+      109.2379
+    ],
+    "free_end": [
+      117.8307,
+      109.6189
+    ],
+    "free_length_mm": 0.381,
+    "free_length_mil": 15.0,
+    "design_width_mm": 0.12,
+    "copper_midspan_width_mm": 0.12,
+    "reference_overlaps_mm": {
+      "F.Cu": {
+        "GND": 0.381
+      },
+      "In1.Cu": {
+        "GND": 0.0
+      },
+      "In2.Cu": {
+        "GND": 0.381
+      },
+      "B.Cu": {
+        "GND": 0.381
+      }
+    },
+    "midpoint_to_nearest_other_net_mm": 0.7505
+  }
+}

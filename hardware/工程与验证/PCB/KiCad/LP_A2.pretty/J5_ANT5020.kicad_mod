@@ -1,0 +1,126 @@
+(footprint "J5_ANT5020"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5907d23c-185b-44c9-9b0b-50331613d15b")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.065)
+			)
+		)
+	)
+	(property "Value" "BW2.4MNX5020"
+		(at 0 1.1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71ee7e69-14ae-4edd-a4f9-fb7587e4e222")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a8776cb3-13bf-4f18-9d37-12fe1bbef61d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f668e522-4018-4cff-b791-78c021de3639")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "BW2.4MNX5020"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "332f9f1b-e43e-5847-a578-31609d79ca04")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C49330091"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8504197-728a-54d7-b86a-a0e6aff0f7fa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Part" "2.4 GHz SMT"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e0607e87-ca8f-559f-9bf1-83af5b8cbe4f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0.194106 -3.590766) (xy 0.150564 -3.596465) (xy 0.107887 -3.586118) (xy 0.07179 -3.561109) (xy 0.047108 -3.524789)
+			(xy -0.224117 -2.904176) (xy -1.888375 2.217848) (xy -2.033705 2.879308) (xy -2.035084 2.923199)
+			(xy -2.020581 2.964647) (xy -1.992136 2.998102) (xy -1.953561 3.019084) (xy -0.194106 3.590766) (xy -0.150565 3.596465)
+			(xy -0.107889 3.586118) (xy -0.071792 3.561111) (xy -0.047109 3.524792) (xy 0.224108 2.904244) (xy 1.88837 -2.217783)
+			(xy 2.033706 -2.879309) (xy 2.035084 -2.9232) (xy 2.02058 -2.964648) (xy 1.992136 -2.998103) (xy 1.953561 -3.019084)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f5a9aab8-47e3-5c29-9984-24bf497a6fda")
+	)
+	(pad "1" smd rect
+		(at -0.741641 2.282536 72)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "37ba46dd-a431-560a-9728-5a566bd32902")
+	)
+	(pad "2" smd rect
+		(at 0.741641 -2.282536 72)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5ab9c73a-654f-5279-9b23-cb4c30a82954")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/J5.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

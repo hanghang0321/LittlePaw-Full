@@ -1,0 +1,81 @@
+(footprint "C67_C0201"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "C67"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b7c69e05-175e-474a-abc2-f9c1927fb6c5")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.065)
+			)
+		)
+	)
+	(property "Value" "NC"
+		(at 0 1.1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8d27cb87-ac74-4f3c-b343-6aeff5875287")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12c24013-d763-4eab-9baf-5b7169a3cd5a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1672ef5-b0f1-4b50-b7fd-eb687e9296f7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd dnp)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0.275772 -0.516188) (xy 0.236841 -0.542201) (xy 0.190919 -0.551335) (xy 0.144997 -0.542201) (xy 0.106066 -0.516188)
+			(xy -0.516188 0.106066) (xy -0.542201 0.144997) (xy -0.551335 0.190919) (xy -0.542201 0.236841) (xy -0.516188 0.275772)
+			(xy -0.275772 0.516188) (xy -0.236841 0.542201) (xy -0.190919 0.551335) (xy -0.144997 0.542201) (xy -0.106066 0.516188)
+			(xy 0.516188 -0.106066) (xy 0.542201 -0.144997) (xy 0.551335 -0.190919) (xy 0.542201 -0.236841) (xy 0.516188 -0.275772)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "85626639-94d0-5864-8175-6285598c7cc6")
+	)
+	(pad "1" smd rect
+		(at -0.19799 0.19799 45)
+		(size 0.32 0.34)
+		(layers "F.Cu" "F.Mask")
+		(uuid "9302afb3-69ce-54f9-9c67-9930ef9d95b7")
+	)
+	(pad "2" smd rect
+		(at 0.19799 -0.19799 45)
+		(size 0.32 0.34)
+		(layers "F.Cu" "F.Mask")
+		(uuid "ffb73c23-3d2c-5642-b937-82f167c3cd34")
+	)
+	(embedded_fonts no)
+)

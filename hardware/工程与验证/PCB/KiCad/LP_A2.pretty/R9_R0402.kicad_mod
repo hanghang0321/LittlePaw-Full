@@ -1,0 +1,118 @@
+(footprint "R9_R0402"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R9"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "706b52be-1ae2-4870-a8e4-fdf5e70ed8bf")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.065)
+			)
+		)
+	)
+	(property "Value" "47K 0.1%"
+		(at 0 -1.1 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e931384d-6e26-492f-84ac-31398e580d6d")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "5f1112b7-69d4-4480-8dfa-2970d73518d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "15bc906b-49cd-4c66-88e4-64db7e6f9e80")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "MPN" "RT0402BRD0747KL"
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "c50e328f-0e9d-57be-90da-f35860916239")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "LCSC" "C728561"
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "39ab2c3c-2d12-54ab-a549-3cd6f7364fae")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.82 0.28) (xy -0.810866 0.325922) (xy -0.784853 0.364853) (xy -0.745922 0.390866) (xy -0.7 0.4)
+			(xy 0.7 0.4) (xy 0.745922 0.390866) (xy 0.784853 0.364853) (xy 0.810866 0.325922) (xy 0.82 0.28)
+			(xy 0.82 -0.28) (xy 0.810866 -0.325922) (xy 0.784853 -0.364853) (xy 0.745922 -0.390866) (xy 0.7 -0.4)
+			(xy -0.7 -0.4) (xy -0.745922 -0.390866) (xy -0.784853 -0.364853) (xy -0.810866 -0.325922) (xy -0.82 -0.28)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "aa9de93b-bc5d-5a69-8e59-33be81d04e14")
+	)
+	(pad "1" smd rect
+		(at 0.45 0 180)
+		(size 0.5 0.56)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5e3d4a3d-c4d1-5f59-9441-72b246c3e039")
+	)
+	(pad "2" smd rect
+		(at -0.45 0 180)
+		(size 0.5 0.56)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0589210a-01b8-53d9-bd1a-2103de6eadae")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/SMD_blackR_100_0.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

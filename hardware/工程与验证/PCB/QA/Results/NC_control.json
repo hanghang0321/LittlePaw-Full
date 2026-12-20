@@ -1,0 +1,18 @@
+{
+  "isolated_scratch_copy_only": true,
+  "remove_U15_11_NC": [
+    "isolated_pin_label"
+  ],
+  "restored_design": [],
+  "rename_to_EXTEND_IO12": {
+    "erc": [],
+    "parity": [
+      "net_conflict"
+    ],
+    "netlist_endpoint_count": 4,
+    "rejected_by_native_parity_and_netlist_compare": true
+  },
+  "add_wire_to_GND": [
+    "multiple_net_names"
+  ]
+}

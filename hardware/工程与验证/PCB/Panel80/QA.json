@@ -1,0 +1,80 @@
+{
+  "variant": "LP80 A2.5 1-up SMT carrier. Solid tabs, secondary routing along finished outline after assembly.",
+  "zip_sha256": "d085e8e423c4a3b02ff9b1e34d3083a77f375d296768409ad8ecf2c30aa75297",
+  "unit_zip_sha256": "bb4f1c8dae63cd2b0a08aee4d39e191c13c62a160debe5f0c763aec6f2602db7",
+  "board_count": 1,
+  "total_gerber_and_drill_files": 13,
+  "panel_bounds_mm": [
+    80,
+    80
+  ],
+  "panel_radius_mm": 2.0,
+  "profile_loops": 5,
+  "closed_interior_pockets": 4,
+  "D2_NPTH_tooling_centres_from_lower_left_mm": [
+    [
+      4,
+      76
+    ],
+    [
+      76,
+      76
+    ],
+    [
+      76,
+      4
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "D1_fiducials_each_side_mm": [
+    [
+      11,
+      76.15
+    ],
+    [
+      69,
+      76.15
+    ],
+    [
+      64,
+      3.85
+    ],
+    [
+      11,
+      3.85
+    ]
+  ],
+  "extra_reject_mark_each_side_mm": [
+    13.5,
+    65
+  ],
+  "opening_mm": 2,
+  "rail_min_mm": 7.6,
+  "bridges_min_throat_mm": 4.2,
+  "bridge_axes_CW_deg_from_right": [
+    2.35,
+    90.0,
+    147.0,
+    206.0
+  ],
+  "outline_overlap_into_unit_mm2": 8.63e-07,
+  "PTH": 419,
+  "NPTH": 21,
+  "per_unit_vias": 395,
+  "unit_copper_difference_test": true,
+  "unit_mask_matches": true,
+  "unit_paste_matches": true,
+  "unit_plated_drill_bytes_equal": true,
+  "pick_place_origin_Gerber_mm": [
+    60,
+    -140
+  ],
+  "pick_place_shift_vs_single_mm": [
+    11.1855,
+    11.68667
+  ],
+  "CPL_count": 231
+}

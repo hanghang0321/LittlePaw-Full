@@ -1,0 +1,110 @@
+{
+  "type": "KiCad explicit no_connect flags placed at physical symbol pins",
+  "endpoints": {
+    "U10-1": [
+      [
+        "DOUT",
+        "passive",
+        1
+      ],
+      [
+        "DOUT",
+        "passive+no_connect",
+        1
+      ]
+    ],
+    "U15-11": [
+      [
+        "EXTEND_IO8",
+        "passive",
+        1
+      ],
+      [
+        "EXTEND_IO8",
+        "passive+no_connect",
+        1
+      ]
+    ],
+    "U15-17": [
+      [
+        "EXTEND_IO13",
+        "passive",
+        1
+      ],
+      [
+        "EXTEND_IO13",
+        "passive+no_connect",
+        1
+      ]
+    ],
+    "U15-18": [
+      [
+        "EXTEND_IO14",
+        "passive",
+        1
+      ],
+      [
+        "EXTEND_IO14",
+        "passive+no_connect",
+        1
+      ]
+    ],
+    "U15-19": [
+      [
+        "EXTEND_IO15",
+        "passive",
+        1
+      ],
+      [
+        "EXTEND_IO15",
+        "passive+no_connect",
+        1
+      ]
+    ],
+    "U15-20": [
+      [
+        "EXTEND_IO16",
+        "passive",
+        1
+      ],
+      [
+        "EXTEND_IO16",
+        "passive+no_connect",
+        1
+      ]
+    ],
+    "R71-2": [
+      [
+        "SD_D1",
+        "passive",
+        1
+      ],
+      [
+        "SD_D1",
+        "passive+no_connect",
+        1
+      ]
+    ],
+    "R64-2": [
+      [
+        "SD_D2",
+        "passive",
+        1
+      ],
+      [
+        "SD_D2",
+        "passive+no_connect",
+        1
+      ]
+    ]
+  },
+  "unchanged_networks": 208,
+  "pin_keys_compared": 813,
+  "same_erc_settings": true,
+  "board_sha256": "2fc477b91cf653ec73369e06a2c84a9e834b94d612ff8f34ce603f394c2525c0",
+  "production_sha256": {
+    "LittlePaw-A2.5-SMT80-Gerber.zip": "d085e8e423c4a3b02ff9b1e34d3083a77f375d296768409ad8ecf2c30aa75297",
+    "BOM.csv": "3182ad45f75abfcdf8638bce5f55a55842eb5c72fad138e7c39387cc78ed3415",
+    "CPL.csv": "49f8703ca2f610fbc4009dd0106c892efcf5de6d7bade2043592a566f5d0fbc2"
+  }
+}

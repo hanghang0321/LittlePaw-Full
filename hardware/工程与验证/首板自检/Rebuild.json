@@ -1,0 +1,12 @@
+{
+  "esp_idf": "5.5.2",
+  "target": "esp32s3",
+  "clean_builds": 2,
+  "merged_binary_sha256": [
+    "4112f5c4649a44fd2cbfbe289fd323cd4574187a8d357d49a1b412fbc461110b",
+    "4112f5c4649a44fd2cbfbe289fd323cd4574187a8d357d49a1b412fbc461110b"
+  ],
+  "size": 256784,
+  "host_C_run": "PASS: 256 byte patterns, 64 diagnostic bitmaps, 1024 frames, 172032 symbols, 144384 zeros, 27648 ones.",
+  "real_device": false
+}

@@ -1,0 +1,14 @@
+﻿位号,面,型号,C码,本体装板高度 mm,进入板内的结构 mm,打开或插合状态与核对事项,厂图页
+H3,底,ZX-MX1.25-2PLT,C7430473,4.70 ±0.10,—,立插。首件实测配线端和弯线半径。吸取盖不用作成品尺寸。,https://atta.szlcsc.com/upload/public/pdf/source/20230619/FFEA3E0B735D40ACF8EE9369BEFE25B0.pdf#page=1
+J1,底,ZX-MX1.25-2PLT,C7430473,4.70 ±0.10,—,立插。与 H3 同座，插前按导线两端实测极性。,https://atta.szlcsc.com/upload/public/pdf/source/20230619/FFEA3E0B735D40ACF8EE9369BEFE25B0.pdf#page=1
+J2,顶,HC-TYPE-C-16P-01A,C2894897,3.26,约 0.90,总高 4.16 减板下脚 0.90。接口中心高 1.68，核实四个壳脚吃锡。,https://atta.szlcsc.com/upload/public/pdf/source/20261027/966F929913383EDB5C7918B4817716E1.pdf#page=1
+J3,顶,HC-FPC-05-LT-24RLTAG,C6120051,4.45 ±0.15,—,24P 闭合 E。带吸取盖 E+0.60，名义 5.05。解锁、弯线先拆盖。,https://atta.szlcsc.com/upload/public/pdf/source/20260206/47C9271882A7CB87ECBE3069473C0BBB.pdf#page=1
+J4,顶,U.FL-R-SMT-1(10),C88373,1.25,—,空座。插合高度视同系列线端而定，图纸示例 1.9 或 2.4。,https://atta.szlcsc.com/upload/public/pdf/source/20191010/C434816_11DAC26C7ED37A2D3E584E7DBDF6972E.pdf#page=3
+J5,顶,BW2.4MNX5020,C49330091,1.00 ±0.10,—,天线 5.00 × 2.00，核介质和整机射频。,https://atta.szlcsc.com/upload/public/pdf/source/20250710/B463D47AECCD3DBE65986E0968A6BA31.pdf#page=5
+J6,顶,HC-FPC-0.5-18P-FH20,C19273931,2.00 ±0.15,—,18P 下接触。翻盖 90° 时约 3.6，排线厚 0.30 ±0.03。,https://atta.szlcsc.com/upload/public/pdf/source/20250603/6AA8948B37EA77A25BE24CFA01BCAC8A.pdf#page=1
+J9,底,ZX-SH1.0-2PLT,C7430451,4.40 ±0.10,—,吸取盖在位为 5.09。未核配线插头、弯线和拉拔。,https://atta.szlcsc.com/upload/public/pdf/source/20261028/7DAD6B36AAAFC11A7B5739C962626468.pdf#page=1
+Key1–Key5,顶,HX-2x4x3.5CA-1.6N,C49234136,1.90 ±0.10,约 0.40,含凸柱总高 2.30。顶杆宽 2.00，高 0.90，柱轴至自由端 2.10。,https://atta.szlcsc.com/upload/public/pdf/source/20261111/48E3786F5FA7B10B27C5183503BF3E9C.pdf#page=1
+LED1,顶,E6X0602VGAC1UDA,C375468,0.60,—,侧发光。底座至光窗总深为 1.10，图面未注尺寸公差 ±0.20。,https://atta.szlcsc.com/upload/public/pdf/source/20260810/369D550AEC978C2B4B5F8680369E6307.pdf#page=5
+P1,顶,X6521WR-2x09H-C60D30,C706890,5.00,尾长 3.00,后焊。0.64 方针，插合段 6.00，焊尾超出板底量还要扣板厚。,https://atta.szlcsc.com/upload/public/pdf/source/20250701/8EC363CE0B367615A128461B9DD202A2.pdf#page=1
+SW1,顶,K3-1270S-F2,C145857,2.00 ±0.20,名义 0.75,2.75 总高，2.0 ±0.2 横向行程。3 为公共端。,https://atta.szlcsc.com/upload/public/pdf/source/20210810/AC15E81158E541214AE583FFE94BA64E.pdf#page=1
+TF1,顶,KH-TF-07F,C4943324,1.90,约 0.55,含定位凸柱总高 2.45。核退卡路径。,https://atta.szlcsc.com/upload/public/pdf/source/20220712/DD74A403054B0AFB50FFF283D94377C2.pdf#page=1

@@ -1,0 +1,82 @@
+{
+  "note": "OCC returned distance=0 with no intersection for components in the central void of the optional annular part. Retain raw numbers. Direct XY projections of every STL triangle vs a box expanded by 0.001 mm, and an independent closed-solid distance evaluation, resolve the degeneracy. Values are for the optional rim alone, not the complete assembly.",
+  "data": {
+    "C44": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.555,
+      "planar_lower_bound_02B_mm": 16.98678,
+      "box_to_mesh_3D_gap_mm": 16.98681
+    },
+    "C52": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.555,
+      "planar_lower_bound_02B_mm": 17.92728,
+      "box_to_mesh_3D_gap_mm": 17.92728
+    },
+    "C100": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.555,
+      "planar_lower_bound_02B_mm": 10.64197,
+      "box_to_mesh_3D_gap_mm": 10.64197
+    },
+    "C56": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.555,
+      "planar_lower_bound_02B_mm": 12.83636,
+      "box_to_mesh_3D_gap_mm": 12.83636
+    },
+    "C82": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.555,
+      "planar_lower_bound_02B_mm": 14.7555,
+      "box_to_mesh_3D_gap_mm": 14.75551
+    },
+    "L5": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.41,
+      "planar_lower_bound_02B_mm": 11.92579,
+      "box_to_mesh_3D_gap_mm": 11.92579
+    },
+    "R42": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.41,
+      "planar_lower_bound_02B_mm": 16.79151,
+      "box_to_mesh_3D_gap_mm": 16.79151
+    },
+    "R25": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.555,
+      "planar_lower_bound_02B_mm": 16.92392,
+      "box_to_mesh_3D_gap_mm": 16.92392
+    },
+    "R38": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.555,
+      "planar_lower_bound_02B_mm": 14.00452,
+      "box_to_mesh_3D_gap_mm": 14.00452
+    },
+    "R45": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.555,
+      "planar_lower_bound_02B_mm": 14.7745,
+      "box_to_mesh_3D_gap_mm": 14.7745
+    },
+    "R75": {
+      "raw_OCC_mm": 0.0,
+      "raw_OCC_intersection_mm3": 0.0,
+      "whole_02_OCC_mm": 1.555,
+      "planar_lower_bound_02B_mm": 14.88971,
+      "box_to_mesh_3D_gap_mm": 14.88977
+    }
+  }
+}

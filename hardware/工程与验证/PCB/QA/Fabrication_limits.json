@@ -1,0 +1,237 @@
+{
+  "process_reference": "https://www.jlc.com/portal/1/serviceGuide",
+  "scope": "Unit only. Dimensions in mm. Uses nominal plot and drill geometry before fabrication tolerances. Mask is 1:1. Other region excludes the copper island physically containing the feature centre. Holes are evaluated individually on all four layers. Some checks deliberately use tighter design targets. A component annulus of 0.25 is preferred. Excludes final copper width compensation, narrow same-net concave notches, physical stock, printing resolution, actual lamination, impedances, solder and assembly. Not factory DFM.",
+  "tests": {
+    "via_drill": {
+      "observed_mm": 0.2,
+      "limit_mm": 0.2,
+      "margin_mm": 0.0
+    },
+    "via_diameter": {
+      "observed_mm": 0.45,
+      "limit_mm": 0.45,
+      "margin_mm": 0.0
+    },
+    "via_to_via_drill_edges": {
+      "observed_mm": 0.426836,
+      "limit_mm": 0.254,
+      "margin_mm": 0.172836
+    },
+    "component_and_mechanical_hole_edges": {
+      "observed_mm": 0.755874,
+      "limit_mm": 0.45,
+      "margin_mm": 0.305874
+    },
+    "via_to_component_or_mechanical_drill": {
+      "observed_mm": 0.458902,
+      "limit_mm": 0.45,
+      "margin_mm": 0.008902
+    },
+    "NPTH_width": {
+      "observed_mm": 0.7,
+      "limit_mm": 0.5,
+      "margin_mm": 0.2
+    },
+    "PTH_or_slot_width": {
+      "observed_mm": 0.6,
+      "limit_mm": 0.5,
+      "margin_mm": 0.1
+    },
+    "plated_slot_length_minus_two_widths": {
+      "observed_mm": 0.2,
+      "limit_mm": 0.0,
+      "margin_mm": 0.2
+    },
+    "legend_text_height_field": {
+      "observed_mm": 1.0,
+      "limit_mm": 1,
+      "margin_mm": 0.0
+    },
+    "legend_text_stroke_field": {
+      "observed_mm": 0.153,
+      "limit_mm": 0.15,
+      "margin_mm": 0.003
+    },
+    "track_width": {
+      "observed_mm": 0.1,
+      "limit_mm": 0.09,
+      "margin_mm": 0.01
+    },
+    "via_to_exposed_mask_hole_edge": {
+      "observed_mm": 0.228,
+      "limit_mm": 0.2,
+      "margin_mm": 0.028
+    },
+    "L1_copper_to_copper": {
+      "observed_mm": 0.101728,
+      "limit_mm": 0.09,
+      "margin_mm": 0.011728
+    },
+    "L1_routed_edge": {
+      "observed_mm": 0.324998,
+      "limit_mm": 0.3,
+      "margin_mm": 0.024998
+    },
+    "L1_NPTH_to_copper": {
+      "observed_mm": 0.205915,
+      "limit_mm": 0.2,
+      "margin_mm": 0.005915
+    },
+    "L1_via_hole_to_other_region": {
+      "observed_mm": 0.226253,
+      "limit_mm": 0.2,
+      "margin_mm": 0.026253
+    },
+    "L1_component_PTH_to_other_region": {
+      "observed_mm": 0.371764,
+      "limit_mm": 0.3,
+      "margin_mm": 0.071764
+    },
+    "L1_component_hole_ring": {
+      "observed_mm": 0.219971,
+      "limit_mm": 0.18,
+      "margin_mm": 0.039971
+    },
+    "F_mask_web": {
+      "observed_mm": 0.1745,
+      "limit_mm": 0.1,
+      "margin_mm": 0.0745
+    },
+    "F_pad_spacing_including_same_net": {
+      "observed_mm": 0.1745,
+      "limit_mm": 0.15,
+      "margin_mm": 0.0245
+    },
+    "F_mask_to_disjoint_copper": {
+      "observed_mm": 0.12785,
+      "limit_mm": 0.127,
+      "margin_mm": 0.00085
+    },
+    "F_silk_to_mask": {
+      "observed_mm": 0.16047,
+      "limit_mm": 0.15,
+      "margin_mm": 0.01047
+    },
+    "F_silk_line": {
+      "observed_mm": 0.15,
+      "limit_mm": 0.15,
+      "margin_mm": 0.0
+    },
+    "L2_copper_to_copper": {
+      "observed_mm": 0.176871,
+      "limit_mm": 0.09,
+      "margin_mm": 0.086871
+    },
+    "L2_routed_edge": {
+      "observed_mm": 0.324998,
+      "limit_mm": 0.3,
+      "margin_mm": 0.024998
+    },
+    "L2_NPTH_to_copper": {
+      "observed_mm": 0.205915,
+      "limit_mm": 0.2,
+      "margin_mm": 0.005915
+    },
+    "L2_via_hole_to_other_region": {
+      "observed_mm": 0.301497,
+      "limit_mm": 0.3,
+      "margin_mm": 0.001497
+    },
+    "L2_component_PTH_to_other_region": {
+      "observed_mm": 0.4585,
+      "limit_mm": 0.3,
+      "margin_mm": 0.1585
+    },
+    "L2_component_hole_ring": {
+      "observed_mm": 0.250358,
+      "limit_mm": 0.18,
+      "margin_mm": 0.070358
+    },
+    "L3_copper_to_copper": {
+      "observed_mm": 0.1019,
+      "limit_mm": 0.09,
+      "margin_mm": 0.0119
+    },
+    "L3_routed_edge": {
+      "observed_mm": 0.324998,
+      "limit_mm": 0.3,
+      "margin_mm": 0.024998
+    },
+    "L3_NPTH_to_copper": {
+      "observed_mm": 0.205915,
+      "limit_mm": 0.2,
+      "margin_mm": 0.005915
+    },
+    "L3_via_hole_to_other_region": {
+      "observed_mm": 0.301491,
+      "limit_mm": 0.3,
+      "margin_mm": 0.001491
+    },
+    "L3_component_PTH_to_other_region": {
+      "observed_mm": 0.402855,
+      "limit_mm": 0.3,
+      "margin_mm": 0.102855
+    },
+    "L3_component_hole_ring": {
+      "observed_mm": 0.219325,
+      "limit_mm": 0.18,
+      "margin_mm": 0.039325
+    },
+    "L4_copper_to_copper": {
+      "observed_mm": 0.10187,
+      "limit_mm": 0.09,
+      "margin_mm": 0.01187
+    },
+    "L4_routed_edge": {
+      "observed_mm": 0.324998,
+      "limit_mm": 0.3,
+      "margin_mm": 0.024998
+    },
+    "L4_NPTH_to_copper": {
+      "observed_mm": 0.205915,
+      "limit_mm": 0.2,
+      "margin_mm": 0.005915
+    },
+    "L4_via_hole_to_other_region": {
+      "observed_mm": 0.226216,
+      "limit_mm": 0.2,
+      "margin_mm": 0.026216
+    },
+    "L4_component_PTH_to_other_region": {
+      "observed_mm": 0.3634,
+      "limit_mm": 0.3,
+      "margin_mm": 0.0634
+    },
+    "L4_component_hole_ring": {
+      "observed_mm": 0.219971,
+      "limit_mm": 0.18,
+      "margin_mm": 0.039971
+    },
+    "B_mask_web": {
+      "observed_mm": 0.186701,
+      "limit_mm": 0.1,
+      "margin_mm": 0.086701
+    },
+    "B_pad_spacing_including_same_net": {
+      "observed_mm": 0.186701,
+      "limit_mm": 0.15,
+      "margin_mm": 0.036701
+    },
+    "B_mask_to_disjoint_copper": {
+      "observed_mm": 0.1285,
+      "limit_mm": 0.127,
+      "margin_mm": 0.0015
+    },
+    "B_silk_to_mask": {
+      "observed_mm": 0.16183,
+      "limit_mm": 0.15,
+      "margin_mm": 0.01183
+    },
+    "B_silk_line": {
+      "observed_mm": 0.15,
+      "limit_mm": 0.15,
+      "margin_mm": 0.0
+    }
+  },
+  "failed": []
+}

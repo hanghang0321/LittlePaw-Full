@@ -1,0 +1,307 @@
+{
+  "total_segments": 2745,
+  "track_min_mm": 0.1,
+  "vias": 395,
+  "mechanical_through_L1_L4_045_020": true,
+  "front_and_back_tenting": true,
+  "segment_by_layer": {
+    "F.Cu": 1264,
+    "B.Cu": 958,
+    "In2.Cu": 504,
+    "In1.Cu": 19
+  },
+  "L2_non_GND_bridge_nets": [
+    "3V3"
+  ],
+  "USB": {
+    "P": {
+      "primary_pin": "B6",
+      "other_pin": "A6",
+      "primary_top_route_mm": 29.09941,
+      "other_top_route_mm": 31.92753,
+      "series_pad_centres_mm": 0.56,
+      "series_to_soc_mm": 2.5096,
+      "all_segments_before_resistor": {
+        "total_mm": 50.7865,
+        "widths_mm": [
+          0.15
+        ],
+        "layers": [
+          "F.Cu",
+          "In2.Cu"
+        ]
+      },
+      "vias_in_branches": 2,
+      "centerline_over_L2_GND_percent": 96.942,
+      "non_GND_centerline_mm": 0.8898
+    },
+    "N": {
+      "primary_pin": "B7",
+      "other_pin": "A7",
+      "primary_top_route_mm": 29.37432,
+      "other_top_route_mm": 30.55243,
+      "series_pad_centres_mm": 0.56,
+      "series_to_soc_mm": 2.5091,
+      "all_segments_before_resistor": {
+        "total_mm": 49.8149,
+        "widths_mm": [
+          0.15
+        ],
+        "layers": [
+          "F.Cu",
+          "In2.Cu"
+        ]
+      },
+      "vias_in_branches": 2,
+      "centerline_over_L2_GND_percent": 97.024,
+      "non_GND_centerline_mm": 0.8742
+    },
+    "primary_length_difference_mm": 0.27491,
+    "other_length_difference_mm": 1.3751,
+    "includes": "shortest connected top copper centerlines only; lengths exclude the two resistor bodies, package paths, branch loading and connector contacts"
+  },
+  "flash": {
+    "SPICLK": {
+      "total_mm": 13.1237,
+      "widths_mm": [
+        0.135
+      ],
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "via_count": 1
+    },
+    "SPICS0": {
+      "total_mm": 5.7444,
+      "widths_mm": [
+        0.13
+      ],
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "via_count": 1
+    },
+    "SPIQ": {
+      "total_mm": 6.9486,
+      "widths_mm": [
+        0.13
+      ],
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "via_count": 1
+    },
+    "SPID": {
+      "total_mm": 15.1725,
+      "widths_mm": [
+        0.13
+      ],
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "via_count": 1
+    },
+    "SPIHD": {
+      "total_mm": 11.2264,
+      "widths_mm": [
+        0.12,
+        0.13
+      ],
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "via_count": 1
+    },
+    "SPIWP": {
+      "total_mm": 5.126,
+      "widths_mm": [
+        0.13
+      ],
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "via_count": 1
+    },
+    "VDD_SPI": {
+      "total_mm": 16.031,
+      "widths_mm": [
+        0.21,
+        0.24
+      ],
+      "layers": [
+        "B.Cu",
+        "F.Cu",
+        "In2.Cu"
+      ],
+      "via_count": 2
+    }
+  },
+  "XTAL_RF": {
+    "XTALN": {
+      "total_mm": 4.0197,
+      "widths_mm": [
+        0.15
+      ],
+      "layers": [
+        "F.Cu"
+      ],
+      "centerline_over_L2_GND_percent": 100.0,
+      "non_GND_centerline_mm": 0
+    },
+    "XTALP": {
+      "total_mm": 2.7762,
+      "widths_mm": [
+        0.15
+      ],
+      "layers": [
+        "F.Cu"
+      ],
+      "centerline_over_L2_GND_percent": 100.0,
+      "non_GND_centerline_mm": 0
+    },
+    "NetC14_2": {
+      "total_mm": 2.897,
+      "widths_mm": [
+        0.15
+      ],
+      "layers": [
+        "F.Cu"
+      ],
+      "centerline_over_L2_GND_percent": 100.0,
+      "non_GND_centerline_mm": 0
+    },
+    "LNA_IN": {
+      "total_mm": 2.0125,
+      "widths_mm": [
+        0.16
+      ],
+      "layers": [
+        "F.Cu"
+      ],
+      "centerline_over_L2_GND_percent": 100.0,
+      "non_GND_centerline_mm": 0
+    },
+    "NetC12_2": {
+      "total_mm": 1.8691,
+      "widths_mm": [
+        0.16
+      ],
+      "layers": [
+        "F.Cu"
+      ],
+      "centerline_over_L2_GND_percent": 100.0,
+      "non_GND_centerline_mm": 0
+    },
+    "NetJ5_1": {
+      "total_mm": 4.673,
+      "widths_mm": [
+        0.16
+      ],
+      "layers": [
+        "F.Cu"
+      ],
+      "centerline_over_L2_GND_percent": 24.673,
+      "non_GND_centerline_mm": 3.52
+    },
+    "NetJ4_2": {
+      "total_mm": 5.1876,
+      "widths_mm": [
+        0.16,
+        0.17
+      ],
+      "layers": [
+        "F.Cu"
+      ],
+      "centerline_over_L2_GND_percent": 100.0,
+      "non_GND_centerline_mm": 0
+    },
+    "VDD3V3": {
+      "total_mm": 4.468,
+      "widths_mm": [
+        0.245,
+        0.51
+      ],
+      "layers": [
+        "F.Cu"
+      ],
+      "centerline_over_L2_GND_percent": 100.0,
+      "non_GND_centerline_mm": 0
+    }
+  },
+  "U4_EP": {
+    "adjacent_GND_via_count": 12,
+    "peripheral_via_centers_y_down": [
+      [
+        15.574,
+        5.937869
+      ],
+      [
+        14.309951,
+        8.423
+      ],
+      [
+        13.161019,
+        8.584036
+      ],
+      [
+        13.156912,
+        3.403
+      ],
+      [
+        11.969351,
+        3.402862
+      ],
+      [
+        10.6856,
+        4.724312
+      ],
+      [
+        14.327,
+        3.403
+      ],
+      [
+        15.6516,
+        7.190015
+      ],
+      [
+        15.65972,
+        4.771674
+      ],
+      [
+        10.652266,
+        7.0975
+      ],
+      [
+        10.657,
+        5.913
+      ],
+      [
+        12.007,
+        8.401566
+      ]
+    ],
+    "min_EP_edge_to_hole_mm": 0.307
+  },
+  "J4_core": {
+    "checked_layers": [
+      1
+    ],
+    "copper_intersections": []
+  },
+  "J5_core": {
+    "checked_layers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "copper_intersections": []
+  },
+  "segments_not_in_own_CAM_net": 0
+}

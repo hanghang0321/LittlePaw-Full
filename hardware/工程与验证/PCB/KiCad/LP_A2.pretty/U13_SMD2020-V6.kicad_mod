@@ -1,0 +1,132 @@
+(footprint "U13_SMD2020-V6"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U13"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "b00755e3-3a6f-4f1c-871e-47d7b44ff401")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.065)
+			)
+		)
+	)
+	(property "Value" "WS2812B-2020-V6"
+		(at 0 -1.1 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc5fcd6f-215c-42ba-93fb-93e5347b1b9c")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "cf072f19-0677-4aec-93b8-4d53e0765f51")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "276f89c3-b985-4a1e-aca8-905ec178e721")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "MPN" "WS2812B-2020-V6"
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "4cc3ce77-e141-51af-a94c-dc78b5bbc17d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "LCSC" "C52917434"
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "ed255993-e45d-59a4-b4c4-3f71a27c780b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0.482465 1.579706) (xy 0.449073 1.607328) (xy 0.408047 1.621287) (xy 0.364738 1.619764) (xy 0.154589 1.573288)
+			(xy 0.101651 1.54712) (xy -1.541267 0.168547) (xy -1.57623 0.120958) (xy -1.658485 -0.077934) (xy -1.667504 -0.12032)
+			(xy -1.66088 -0.163144) (xy -1.639477 -0.200824) (xy -0.482465 -1.579706) (xy -0.449073 -1.607328)
+			(xy -0.408047 -1.621287) (xy -0.364738 -1.619764) (xy -0.158555 -1.574319) (xy -0.097496 -1.543842)
+			(xy 1.541267 -0.168547) (xy 1.57623 -0.120958) (xy 1.658485 0.077934) (xy 1.667504 0.12032) (xy 1.66088 0.163144)
+			(xy 1.639477 0.200824)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8e8b6175-ce10-599b-8391-ba01efaadfb0")
+	)
+	(pad "1" smd rect
+		(at 0.3474 1.00948 320)
+		(size 0.7 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e5320b1e-3f3f-56df-b649-2cad0cc2e0f4")
+	)
+	(pad "2" smd rect
+		(at 1.05446 0.16683 320)
+		(size 0.7 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "77a0a21e-5789-5038-8bc5-4de282ca5f1d")
+	)
+	(pad "3" smd rect
+		(at -0.3474 -1.00948 320)
+		(size 0.7 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "36e73a26-a00c-57fd-a114-45e4911c6db8")
+	)
+	(pad "4" smd rect
+		(at -1.05446 -0.16683 320)
+		(size 0.7 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "da2603cc-90c9-5a1d-8eae-6954d338383a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/U13.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

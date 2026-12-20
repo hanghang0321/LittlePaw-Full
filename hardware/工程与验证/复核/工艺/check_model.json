@@ -1,0 +1,21 @@
+{
+  "approximate_bare_Z": 55.54891334537869,
+  "FEM_bare": {
+    "w_mm": 0.17,
+    "gap_mm": 0,
+    "side_clearance_mm": 0,
+    "height_mm": 0.1,
+    "er": 4.1,
+    "copper_mm": 0,
+    "taper_mm": 0,
+    "mask_er": 0,
+    "mesh_mm": 0.0025,
+    "nodes": 11186,
+    "c_air_pF_m": 34.47497,
+    "c_pF_m": 106.80452,
+    "eps_eff": 3.09803,
+    "Z_ohm": 54.971,
+    "delay_ps_mm": 5.8711
+  },
+  "max_mesh_difference": 0.22399999999998954
+}

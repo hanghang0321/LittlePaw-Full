@@ -1,0 +1,97 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-19T17:46:13",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e",
+            "violations": []
+        },
+        {
+            "path": "/01  Input and battery path/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/9b35f65b-5d08-5b15-a005-4e79008879c9",
+            "violations": []
+        },
+        {
+            "path": "/02  Processor and boot/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/b8bd108c-ffa0-5fa9-834d-6c64addb4ef5",
+            "violations": []
+        },
+        {
+            "path": "/03  Supply, RF and XTAL/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/9207c88c-04bf-5562-9e81-7b08e9817ca0",
+            "violations": []
+        },
+        {
+            "path": "/04  I/O expander and keys/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/a54df8cf-51aa-503a-904e-095a6822954f",
+            "violations": []
+        },
+        {
+            "path": "/05  Display and breakout/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/de2d39e9-3284-5c9b-855e-1c72d4ba29a0",
+            "violations": []
+        },
+        {
+            "path": "/06  Camera and USB selection/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/46923e5e-2587-53b4-a10d-a946ff5c9f73",
+            "violations": []
+        },
+        {
+            "path": "/07  RTC and microSD/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/c69e8f9b-6ee0-5502-86c4-d3b9f1e9c8fe",
+            "violations": []
+        },
+        {
+            "path": "/08  Addressable light ring/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/3e2fbc36-7496-57eb-8761-1ea1d3f5fcc2",
+            "violations": []
+        },
+        {
+            "path": "/09  Audio codec/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/cd917285-f714-5d45-b482-6d94842c105d",
+            "violations": []
+        },
+        {
+            "path": "/10  ADC and reference/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/3b43d2c0-ec43-5a16-b4b2-08f4fdf1f8b8",
+            "violations": []
+        },
+        {
+            "path": "/11  Power amplifier and echo/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/d53075c5-30fb-56fc-8acf-4a735e810e5e",
+            "violations": []
+        },
+        {
+            "path": "/12  Microphone pair/",
+            "uuid_path": "/2b00ba0d-4540-5091-b9e7-a8633575d28e/2d818631-5829-58a1-97bc-6c52e4faa0de",
+            "violations": []
+        }
+    ],
+    "source": "LittlePaw.kicad_sch"
+}

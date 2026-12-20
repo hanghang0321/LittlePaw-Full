@@ -1,0 +1,127 @@
+(footprint "LED1_LED-SMD_TZ-P2-0602GTS1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "LED1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "29f87919-237e-418b-9d19-bdfba05a266c")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.065)
+			)
+		)
+	)
+	(property "Value" "E6X0602VGAC1UDA"
+		(at 0 1.1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e9e11982-ac7f-4872-b8bc-a71af3e63768")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "77b2a059-3ba0-40bf-b125-6aa408cc9530")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f630c2cf-e187-48e3-b9e4-3c72b24e2739")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "E6X0602VGAC1UDA"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ba62ffe5-d41c-57e3-81d6-27218f36e7cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C375468"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e4fbbfbf-1100-51ac-86dc-0335180dacbd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Part" "CHG GREEN"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff1d5818-356d-5421-9a25-2c1a3092257e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0.336346 -1.499227) (xy 0.299536 -1.522436) (xy 0.25687 -1.530992) (xy 0.213958 -1.52377) (xy -1.101615 -1.044942)
+			(xy -1.137191 -1.024535) (xy -1.163816 -0.99334) (xy -1.178382 -0.955001) (xy -1.344727 -0.096321)
+			(xy -1.345677 -0.056289) (xy -1.331083 0.026873) (xy -1.036945 0.835009) (xy -1.012656 0.875037)
+			(xy -0.974897 0.902723) (xy -0.929417 0.913852) (xy -0.883141 0.90673) (xy 0.470019 0.41423) (xy 1.259362 0.126932)
+			(xy 1.29939 0.102643) (xy 1.327076 0.064884) (xy 1.338205 0.019404) (xy 1.331083 -0.026873) (xy 1.036945 -0.835009)
+			(xy 1.005528 -0.882186)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "836c9517-30e2-501b-93d1-f1539bfa2859")
+	)
+	(pad "A" smd rect
+		(at 0.67658 -0.24625 200)
+		(size 0.84 0.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "75a597f6-57bd-549d-a0a3-d05f1771a264")
+	)
+	(pad "K" smd rect
+		(at -0.67658 0.24625 200)
+		(size 0.84 0.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f79f307c-bc32-5cf9-a026-e5e246cdfe7a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/LED1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

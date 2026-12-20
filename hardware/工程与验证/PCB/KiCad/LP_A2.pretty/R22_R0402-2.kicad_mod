@@ -1,0 +1,120 @@
+(footprint "R22_R0402-2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R22"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a69cd055-d1bb-4095-874c-0fb117816245")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.065)
+			)
+		)
+	)
+	(property "Value" "0R"
+		(at 0 1.1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "565e6b01-a1ca-43b8-91bc-8b62e8d0f820")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9cb2395b-9ab3-4d3e-a926-936b650e6cfb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4e73ae88-6775-44dc-9393-b048bba49b41")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "0402WGF0000TCE"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2307851a-f764-570c-9797-fa5e6ebfa1c2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C17168"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f98bc156-5ab5-5c26-926f-9abc456f2a85")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -1.180003 -0.39) (xy -1.434792 -0.364253) (xy -1.490341 -0.331153) (xy -1.521039 -0.284167) (xy -1.530006 -0.236)
+			(xy -1.529155 0.251027) (xy -1.520468 0.285628) (xy -1.499864 0.320667) (xy -1.441779 0.361937) (xy -1.180003 0.39)
+			(xy 1.179997 0.39) (xy 1.225919 0.380866) (xy 1.26485 0.354853) (xy 1.290863 0.315922) (xy 1.299997 0.27)
+			(xy 1.299997 -0.27) (xy 1.290863 -0.315922) (xy 1.26485 -0.354853) (xy 1.225919 -0.380866) (xy 1.179997 -0.39)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5a2a88d1-6698-555f-930f-99ff8e39ed97")
+	)
+	(pad "1" smd rect
+		(at -0.000003 0 180)
+		(size 0.54 0.54)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b77e5d96-b7c2-5989-9f39-a07172419b06")
+	)
+	(pad "2" smd rect
+		(at -0.910003 0 180)
+		(size 0.54 0.54)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "49d3ad58-72d3-5959-8ea2-dc353ca92d75")
+	)
+	(pad "3" smd rect
+		(at 0.909997 0 180)
+		(size 0.54 0.54)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c078649e-39d6-513e-994f-cf0878b6185c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/JMP_R22.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

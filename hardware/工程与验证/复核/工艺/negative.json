@@ -1,0 +1,147 @@
+{
+  "pcb_sha256": "2fc477b91cf653ec73369e06a2c84a9e834b94d612ff8f34ce603f394c2525c0",
+  "gerber_sha256": "d085e8e423c4a3b02ff9b1e34d3083a77f375d296768409ad8ecf2c30aa75297",
+  "bom_sha256": "3182ad45f75abfcdf8638bce5f55a55842eb5c72fad138e7c39387cc78ed3415",
+  "cpl_sha256": "49f8703ca2f610fbc4009dd0106c892efcf5de6d7bade2043592a566f5d0fbc2",
+  "all_expected_faults_detected": true,
+  "labels_and_evidence": {
+    "L1 bridge across D_N/D_P": [
+      [
+        "D_N",
+        "D_P"
+      ]
+    ],
+    "L1 open only D_P": [
+      [
+        0,
+        161
+      ],
+      [
+        0,
+        168
+      ]
+    ],
+    "D_P removed transition drill": [
+      [
+        0,
+        161
+      ],
+      [
+        0,
+        167
+      ]
+    ],
+    "orientation": [
+      {
+        "check": "CPL rotation axis",
+        "data": [
+          "Q1",
+          90.0,
+          270.0,
+          180.0
+        ]
+      }
+    ],
+    "offset": [
+      {
+        "check": "CPL offset",
+        "data": [
+          "Q1",
+          [
+            30.0421,
+            54.0098
+          ],
+          [
+            29.7921,
+            54.0098
+          ],
+          0.25
+        ]
+      }
+    ],
+    "missing part ID": [
+      {
+        "check": "unresolved SKU",
+        "data": [
+          "HCJ0402ZT0R00",
+          "R32",
+          "0402",
+          ""
+        ]
+      },
+      {
+        "check": "Kicad part code conflict",
+        "data": [
+          "R32",
+          "",
+          "C346504"
+        ]
+      }
+    ],
+    "U5-11 grounded": [
+      {
+        "check": "functional assignment / U5",
+        "data": [
+          11,
+          "NC",
+          "GND"
+        ]
+      }
+    ],
+    "R78 wrong pads": [
+      {
+        "check": "functional assignment / R78 selected pads",
+        "data": [
+          "1 3",
+          [
+            "1",
+            "2"
+          ]
+        ]
+      }
+    ],
+    "R32 wrong code": [
+      {
+        "check": "functional assignment / R32 source",
+        "data": [
+          "C346504",
+          [
+            "HCJ0402ZT0R00",
+            "R32",
+            "0402",
+            "C17168"
+          ]
+        ]
+      }
+    ],
+    "deleted opening F_Mask.gts": {
+      "assert": "[]"
+    },
+    "deleted opening B_Paste.gbp": [
+      {
+        "check": "stencil mismatch",
+        "data": [
+          "B_Cu.gbl",
+          "U6",
+          0.0032332340343650206,
+          [
+            38.39275,
+            40.29275,
+            39.05725,
+            40.95725
+          ],
+          [
+            38.39275,
+            40.29275,
+            39.05725,
+            40.95725
+          ]
+        ]
+      }
+    ],
+    "missing D_P Excellon drills": {
+      "assert": "[]"
+    }
+  },
+  "test_count": 12
+}

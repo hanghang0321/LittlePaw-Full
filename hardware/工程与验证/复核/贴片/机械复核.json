@@ -1,0 +1,3009 @@
+{
+  "revision": "v18",
+  "board_sha256": "2fc477b91cf653ec73369e06a2c84a9e834b94d612ff8f34ce603f394c2525c0",
+  "reference": [
+    "PCB 1.20 mm, local board centre x=y=z=0, top +0.60, USB in +Y. Underboard direct view reflects x once.",
+    "Stage18 assembly STEP filenames and hashes audited on 29 individually identified parts. Six case piece STEP hashes match the sources used for testing.",
+    "Remeasured all 29 parts against the revised case. C117 to C123 read from integrated PCB placements with their shared library STEP names.",
+    "Probe blocks are design clearance checks, not actual plugs, wire bends or case deformation. Solder coverage estimated from approximate metal shapes is not measured. Positive static gaps do not certify a production fit."
+  ],
+  "units": "mm, degrees, mm2, mm3",
+  "board_thickness": 1.2,
+  "stage_3d_parts": 29,
+  "shape_inputs": {
+    "01_Barrel": "431115fea47ba09755d6dfc982711398995fa2c61cf472d6638a4e2563f4eef1",
+    "02_Diffuser": "3f6000fc0f7d5bf09579bafc61a5c8a9775d5e9eed34f3f8156d77d617b11885",
+    "03_Lid": "8b124c247c0212cca9407263b9ed3f891789a32f5b726fb38e24dd952211a78b",
+    "03H_Lid_Header": "b40ef14b6270e80be6ea87d1ad54646421a8855d6e3d0adde9dc70f2fa5b05c2",
+    "02A_Tray": "5ff98d04802aaac4896c797d55920001a8379c8f2f939a23e5b35b47b6fc5d7c",
+    "02B_Rim": "1cc6ba906b4a267ed2eeeded4a8f223014144ed47d1fdd126108acd33e718db9"
+  },
+  "external_geometry": {
+    "Cell": "342459c8cc7da326f6202db29c66a7a89037ed8b43d03184f24909b2d0040467",
+    "Speaker": "b1fbd507e1f3bcc9c9b101983f4a63e14817e778d04549cd1d45952c6cff2271"
+  },
+  "selected_connector_and_control_models": {
+    "H3": {
+      "local_bounds": [
+        -2.57,
+        1.83,
+        -3.75,
+        3.75,
+        0.0,
+        4.7
+      ],
+      "placed_bounds": [
+        -19.95,
+        -15.55,
+        -8.93,
+        -1.43,
+        -5.3,
+        -0.6
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "0",
+          "metal_area_mm2": 2.664,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.21,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "0",
+          "metal_area_mm2": 2.664,
+          "nominal_copper_fraction": 1.0
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 5.894788
+        },
+        "02_Diffuser": {
+          "gap_mm": 1.05
+        },
+        "03_Lid": {
+          "gap_mm": 6.2
+        },
+        "Cell": {
+          "gap_mm": 1.689678
+        },
+        "Speaker": {
+          "gap_mm": 10.04051
+        }
+      },
+      "face": "B",
+      "origin": [
+        82.62,
+        105.18
+      ],
+      "model": "${KIPRJMOD}/3D/H3.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "1a0545874e319965e401c7fa074512e78f2547978710090cbe1536118dd2d1ec",
+      "min_shell_gap_mm": 1.05
+    },
+    "J1": {
+      "local_bounds": [
+        -2.57,
+        1.83,
+        -3.75,
+        3.75,
+        0.0,
+        4.7
+      ],
+      "placed_bounds": [
+        -19.95,
+        -15.55,
+        2.28,
+        9.78,
+        -5.3,
+        -0.6
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "0",
+          "metal_area_mm2": 2.664,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.21,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "0",
+          "metal_area_mm2": 2.664,
+          "nominal_copper_fraction": 1.0
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 5.577639
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.47
+        },
+        "03_Lid": {
+          "gap_mm": 6.2
+        },
+        "Cell": {
+          "gap_mm": 1.689678
+        },
+        "Speaker": {
+          "gap_mm": 10.137663
+        }
+      },
+      "face": "B",
+      "origin": [
+        82.62,
+        93.97
+      ],
+      "model": "${KIPRJMOD}/3D/J1.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "160d3a4bda03f2f34c09f0bafa20b780ac053880390e1f2990ae4a364af3e03c",
+      "min_shell_gap_mm": 0.47
+    },
+    "J9": {
+      "local_bounds": [
+        -2.215,
+        1.525,
+        -2.175,
+        2.175,
+        0.0,
+        4.4
+      ],
+      "placed_bounds": [
+        15.835,
+        19.575,
+        3.765,
+        8.115,
+        -5.0,
+        -0.6
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.14,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "0",
+          "metal_area_mm2": 0.2,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.14,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "0",
+          "metal_area_mm2": 0.2,
+          "nominal_copper_fraction": 1.0
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 5.497622
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.925
+        },
+        "03_Lid": {
+          "gap_mm": 6.2
+        },
+        "Cell": {
+          "gap_mm": 2.080938
+        },
+        "Speaker": {
+          "gap_mm": 10.959719
+        }
+      },
+      "face": "B",
+      "origin": [
+        118.05,
+        94.06
+      ],
+      "model": "${KIPRJMOD}/3D/J9.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "2fb936abad16355d876461a49cef979aa37d79ce51ddaea162935faf76fca798",
+      "min_shell_gap_mm": 0.925
+    },
+    "SW1": {
+      "local_bounds": [
+        -6.52417,
+        2.22354,
+        -2.58194,
+        5.07588,
+        -0.75,
+        2.0
+      ],
+      "placed_bounds": [
+        -20.39417,
+        -11.64646,
+        16.98306,
+        24.64088,
+        -0.15,
+        2.6
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.75,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.75,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "3",
+          "metal_area_mm2": 0.75,
+          "nominal_copper_fraction": 1.0
+        }
+      ],
+      "locator_interference_mm3": 0.0,
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 6.473744
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.45
+        },
+        "03_Lid": {
+          "gap_mm": 3.0
+        },
+        "Cell": {
+          "gap_mm": 6.561739
+        },
+        "Speaker": {
+          "gap_mm": 19.336284
+        }
+      },
+      "face": "F",
+      "origin": [
+        86.13,
+        80.435
+      ],
+      "model": "${KIPRJMOD}/3D/SW1.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "382cb441ed12e16b88274a3b39c70695a98cd6295f6565faa26d73dae8ef74c8",
+      "min_shell_gap_mm": 0.45
+    },
+    "J5": {
+      "local_bounds": [
+        -1.7236,
+        1.7236,
+        -2.68666,
+        2.68666,
+        0.0,
+        1.0
+      ],
+      "placed_bounds": [
+        24.029,
+        27.4762,
+        -10.87136,
+        -5.49804,
+        0.6,
+        1.6
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.91325,
+          "nominal_copper_fraction": 1.0
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.91325,
+          "nominal_copper_fraction": 1.0
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 7.2
+        },
+        "02_Diffuser": {
+          "gap_mm": 1.2
+        },
+        "03_Lid": {
+          "gap_mm": 4.0
+        },
+        "Cell": {
+          "gap_mm": 11.442298
+        },
+        "Speaker": {
+          "gap_mm": 21.227089
+        }
+      },
+      "face": "F",
+      "origin": [
+        125.7526,
+        108.1847
+      ],
+      "model": "${KIPRJMOD}/3D/J5.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "4f0b100f6072de89dc3c61e5e1fae209b26d621d6139f4c0bf9bb2e57a17f194",
+      "min_shell_gap_mm": 1.2
+    },
+    "Key1": {
+      "local_bounds": [
+        -1.91055,
+        2.25495,
+        -2.33809,
+        2.467,
+        -0.4,
+        1.9
+      ],
+      "placed_bounds": [
+        25.02928,
+        29.19478,
+        3.40719,
+        8.21228,
+        0.2,
+        2.5
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.7707,
+          "xy_from_pad_center_mm": [
+            0.29283,
+            0.11336
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.77069,
+          "xy_from_pad_center_mm": [
+            0.31362,
+            0.01555
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95652,
+          "xy_from_pad_center_mm": [
+            0.32768,
+            0.06966
+          ]
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95652,
+          "xy_from_pad_center_mm": [
+            0.32768,
+            0.06965
+          ]
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 6.803091
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.8
+        },
+        "03_Lid": {
+          "gap_mm": 3.1
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.1
+        },
+        "Cell": {
+          "gap_mm": 12.262346
+        },
+        "Speaker": {
+          "gap_mm": 21.231802
+        }
+      },
+      "locator_interference_mm3": 0.0,
+      "actuator": {
+        "axis_angle_deg": 12,
+        "center_xy_mm": [
+          28.993939961540992,
+          6.18189955071729
+        ],
+        "tip_over_R29_mm": 0.645648,
+        "tip_size_mm": [
+          2.0,
+          0.9
+        ],
+        "tool_window_mm": [
+          2.3,
+          1.2
+        ],
+        "window_clearance": {
+          "02_Diffuser": {
+            "gap_mm": 1.55
+          },
+          "03_Lid": {
+            "gap_mm": 3.45
+          },
+          "03H_Lid_Header": {
+            "gap_mm": 3.45
+          }
+        }
+      },
+      "face": "F",
+      "origin": [
+        126.93983,
+        94.254715
+      ],
+      "model": "${KIPRJMOD}/3D/Key1.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "a1ded859f12fedc6f87618d00e748b541948fa57afe4f996214fabb1054499d2",
+      "min_shell_gap_mm": 0.8
+    },
+    "Key2": {
+      "local_bounds": [
+        -2.19568,
+        2.31337,
+        -2.45745,
+        2.47425,
+        -0.4,
+        1.9
+      ],
+      "placed_bounds": [
+        22.78347,
+        27.29252,
+        9.20731,
+        14.13901,
+        0.2,
+        2.5
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.77069,
+          "xy_from_pad_center_mm": [
+            0.25983,
+            0.17633
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.7707,
+          "xy_from_pad_center_mm": [
+            0.30208,
+            0.08569
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95653,
+          "xy_from_pad_center_mm": [
+            0.30361,
+            0.14157
+          ]
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95653,
+          "xy_from_pad_center_mm": [
+            0.30361,
+            0.14157
+          ]
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 6.803822
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.8
+        },
+        "03_Lid": {
+          "gap_mm": 3.1
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.1
+        },
+        "Cell": {
+          "gap_mm": 10.455315
+        },
+        "Speaker": {
+          "gap_mm": 21.24867
+        }
+      },
+      "locator_interference_mm3": 0.0,
+      "actuator": {
+        "axis_angle_deg": 25,
+        "center_xy_mm": [
+          26.88239635277697,
+          12.55225834965547
+        ],
+        "tip_over_R29_mm": 0.668543,
+        "tip_size_mm": [
+          2.0,
+          0.9
+        ],
+        "tool_window_mm": [
+          2.3,
+          1.2
+        ],
+        "window_clearance": {
+          "02_Diffuser": {
+            "gap_mm": 1.55
+          },
+          "03_Lid": {
+            "gap_mm": 3.45
+          },
+          "03H_Lid_Header": {
+            "gap_mm": 3.45
+          }
+        }
+      },
+      "face": "F",
+      "origin": [
+        124.97915,
+        88.33524
+      ],
+      "model": "${KIPRJMOD}/3D/Key2.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "04755977b1a74a2c3a4e1a61b84a277359ad83d0c453c7de846ed8a03a576367",
+      "min_shell_gap_mm": 0.8
+    },
+    "Key3": {
+      "local_bounds": [
+        -2.36827,
+        2.25514,
+        -2.47888,
+        2.35697,
+        -0.4,
+        1.9
+      ],
+      "placed_bounds": [
+        19.3442,
+        23.96761,
+        14.49166,
+        19.32751,
+        0.2,
+        2.5
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.7707,
+          "xy_from_pad_center_mm": [
+            0.2135,
+            0.23025
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.7707,
+          "xy_from_pad_center_mm": [
+            0.27507,
+            0.15146
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95653,
+          "xy_from_pad_center_mm": [
+            0.26398,
+            0.20624
+          ]
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95652,
+          "xy_from_pad_center_mm": [
+            0.26398,
+            0.20625
+          ]
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 6.80348
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.8
+        },
+        "03_Lid": {
+          "gap_mm": 3.1
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.1
+        },
+        "Cell": {
+          "gap_mm": 8.066502
+        },
+        "Speaker": {
+          "gap_mm": 21.24121
+        }
+      },
+      "locator_interference_mm3": 0.0,
+      "actuator": {
+        "axis_angle_deg": 38,
+        "center_xy_mm": [
+          23.367292582574112,
+          18.26342909818388
+        ],
+        "tip_over_R29_mm": 0.657768,
+        "tip_size_mm": [
+          2.0,
+          0.9
+        ],
+        "tool_window_mm": [
+          2.3,
+          1.2
+        ],
+        "window_clearance": {
+          "02_Diffuser": {
+            "gap_mm": 1.55
+          },
+          "03_Lid": {
+            "gap_mm": 3.45
+          },
+          "03H_Lid_Header": {
+            "gap_mm": 3.45
+          }
+        }
+      },
+      "face": "F",
+      "origin": [
+        121.71247,
+        83.02946
+      ],
+      "model": "${KIPRJMOD}/3D/Key3.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "16de12c42a532b9aa64635f6b798274ccb102909e6903f221a375d9d8d8ec280",
+      "min_shell_gap_mm": 0.8
+    },
+    "Key4": {
+      "local_bounds": [
+        -2.47534,
+        2.34292,
+        -2.37659,
+        2.24588,
+        -0.4,
+        1.9
+      ],
+      "placed_bounds": [
+        14.85966,
+        19.67792,
+        19.03708,
+        23.65955,
+        0.2,
+        2.5
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.77069,
+          "xy_from_pad_center_mm": [
+            0.15623,
+            0.27238
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.7707,
+          "xy_from_pad_center_mm": [
+            0.23395,
+            0.20945
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95652,
+          "xy_from_pad_center_mm": [
+            0.21082,
+            0.26035
+          ]
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95653,
+          "xy_from_pad_center_mm": [
+            0.21082,
+            0.26034
+          ]
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 6.803262
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.8
+        },
+        "03_Lid": {
+          "gap_mm": 3.1
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.1
+        },
+        "Cell": {
+          "gap_mm": 6.978288
+        },
+        "Speaker": {
+          "gap_mm": 21.23618
+        }
+      },
+      "locator_interference_mm3": 0.0,
+      "actuator": {
+        "axis_angle_deg": 51,
+        "center_xy_mm": [
+          18.656567821204664,
+          23.045676519059636
+        ],
+        "tip_over_R29_mm": 0.650813,
+        "tip_size_mm": [
+          2.0,
+          0.9
+        ],
+        "tool_window_mm": [
+          2.3,
+          1.2
+        ],
+        "window_clearance": {
+          "02_Diffuser": {
+            "gap_mm": 1.55
+          },
+          "03_Lid": {
+            "gap_mm": 3.45
+          },
+          "03H_Lid_Header": {
+            "gap_mm": 3.45
+          }
+        }
+      },
+      "face": "F",
+      "origin": [
+        117.334995,
+        78.58633
+      ],
+      "model": "${KIPRJMOD}/3D/Key4.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "387d4306faa527e2fa71453fed18c35eedea9f191bab71210ec1d6a29dc6e5de",
+      "min_shell_gap_mm": 0.8
+    },
+    "Key5": {
+      "local_bounds": [
+        -2.46354,
+        2.46961,
+        -2.21311,
+        2.31303,
+        -0.4,
+        1.9
+      ],
+      "placed_bounds": [
+        9.61808,
+        14.55123,
+        22.50792,
+        27.03406,
+        0.2,
+        2.5
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.7707,
+          "xy_from_pad_center_mm": [
+            0.09095,
+            0.30054
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.21426,
+          "nominal_copper_fraction": 0.77069,
+          "xy_from_pad_center_mm": [
+            0.18084,
+            0.25671
+          ]
+        },
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95652,
+          "xy_from_pad_center_mm": [
+            0.14686,
+            0.30109
+          ]
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.2415,
+          "nominal_copper_fraction": 0.95652,
+          "xy_from_pad_center_mm": [
+            0.14686,
+            0.3011
+          ]
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 6.802243
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.8
+        },
+        "03_Lid": {
+          "gap_mm": 3.1
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.1
+        },
+        "Cell": {
+          "gap_mm": 7.326464
+        },
+        "Speaker": {
+          "gap_mm": 21.209552
+        }
+      },
+      "locator_interference_mm3": 0.0,
+      "actuator": {
+        "axis_angle_deg": 64,
+        "center_xy_mm": [
+          13.002199408257063,
+          26.60849749722825
+        ],
+        "tip_over_R29_mm": 0.615356,
+        "tip_size_mm": [
+          2.0,
+          0.9
+        ],
+        "tool_window_mm": [
+          2.3,
+          1.2
+        ],
+        "window_clearance": {
+          "02_Diffuser": {
+            "gap_mm": 1.55
+          },
+          "03_Lid": {
+            "gap_mm": 3.45
+          },
+          "03H_Lid_Header": {
+            "gap_mm": 3.45
+          }
+        }
+      },
+      "face": "F",
+      "origin": [
+        112.08162,
+        75.27897
+      ],
+      "model": "${KIPRJMOD}/3D/Key5.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "e24fba828f7f54b3c862c175b12807928557d8260807d240878123c6095e27d0",
+      "min_shell_gap_mm": 0.8
+    },
+    "LED1": {
+      "local_bounds": [
+        -0.88424,
+        0.88424,
+        -0.52564,
+        0.98846,
+        0.0,
+        0.6
+      ],
+      "placed_bounds": [
+        -10.13474,
+        -8.36626,
+        24.94971,
+        26.46381,
+        0.6,
+        1.2
+      ],
+      "terminal_screens": [
+        {
+          "pin": "K",
+          "metal_area_mm2": 0.175,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.04229,
+            0.01539
+          ]
+        },
+        {
+          "pin": "A",
+          "metal_area_mm2": 0.175,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.04229,
+            -0.01539
+          ]
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 7.2
+        },
+        "02_Diffuser": {
+          "gap_mm": 1.2
+        },
+        "03_Lid": {
+          "gap_mm": 4.4
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 4.4
+        },
+        "Cell": {
+          "gap_mm": 8.431032
+        },
+        "Speaker": {
+          "gap_mm": 21.842069
+        }
+      },
+      "lens_window": {
+        "02_Diffuser": {
+          "gap_mm": 1.15
+        },
+        "03_Lid": {
+          "gap_mm": 4.25
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 4.25
+        }
+      },
+      "face": "F",
+      "origin": [
+        90.7495,
+        74.52465
+      ],
+      "model": "${KIPRJMOD}/3D/LED1.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "aae59dc9214938c080a75b73218f38a6353dbc9baefb0000964c0e30e3142760",
+      "min_shell_gap_mm": 1.2
+    },
+    "J3": {
+      "local_bounds": [
+        -8.8,
+        8.8,
+        -1.5,
+        1.5,
+        0.0,
+        4.45
+      ],
+      "placed_bounds": [
+        -8.8,
+        8.8,
+        -1.56,
+        1.44,
+        0.6,
+        5.05
+      ],
+      "terminal_screens": [
+        {
+          "pin": "1",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "2",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "3",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "4",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "5",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "6",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "7",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "8",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "9",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "10",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "11",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "12",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "13",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "14",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "15",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "16",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "17",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "18",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "19",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "20",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "21",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "22",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "23",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "24",
+          "metal_area_mm2": 0.136,
+          "nominal_copper_fraction": 1.0,
+          "xy_from_pad_center_mm": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "pin": "0",
+          "metal_area_mm2": 2.73576,
+          "nominal_copper_fraction": 0.93937,
+          "xy_from_pad_center_mm": [
+            -0.075,
+            -0.0
+          ]
+        },
+        {
+          "pin": "0",
+          "metal_area_mm2": 2.73576,
+          "nominal_copper_fraction": 0.93937,
+          "xy_from_pad_center_mm": [
+            0.075,
+            -0.0
+          ]
+        }
+      ],
+      "clearances": {
+        "01_Barrel": {
+          "gap_mm": 19.353715
+        },
+        "02_Diffuser": {
+          "gap_mm": 3.0
+        },
+        "03_Lid": {
+          "gap_mm": 0.938136
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 0.938136
+        },
+        "Cell": {
+          "gap_mm": 5.5
+        },
+        "Speaker": {
+          "gap_mm": 14.0
+        }
+      },
+      "access_17.6x3.0": {
+        "03_Lid": {
+          "gap_mm": 0.76
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 0.76
+        }
+      },
+      "access_17.75x3.15": {
+        "03_Lid": {
+          "gap_mm": 0.685
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 0.685
+        }
+      },
+      "face": "F",
+      "origin": [
+        100.0,
+        100.06
+      ],
+      "model": "${KIPRJMOD}/3D/J3.step",
+      "transform": [
+        "0 0 0",
+        "1 1 1",
+        "0 0 0"
+      ],
+      "sha256": "0ff944ba95bacd9e67ac8b6217e36d008d588fe05776f087398a7c58286c914a",
+      "min_shell_gap_mm": 0.938136
+    }
+  },
+  "additional_step_checks": {
+    "C118": {
+      "sha256": "7cdca762299ccae0c29f5cc1bf34a5bad2906bc5ef720a993346911b3c49dde8",
+      "step": "SMD_tan_60_0.step",
+      "bounds": [
+        -14.8,
+        -14.2,
+        -19.05,
+        -18.75,
+        -0.845,
+        -0.6
+      ],
+      "source_side": "B",
+      "origin_xy": [
+        -14.5,
+        -18.900000000000006
+      ],
+      "solids": 3,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 0.855
+        },
+        "02A_Tray": {
+          "gap_mm": 1.555
+        },
+        "02B_Rim": {
+          "gap_mm": 0.855
+        }
+      },
+      "guard_box": {
+        "added_xy_per_side": 0.15,
+        "height_including_solder": 0.5,
+        "gaps_mm": {
+          "02_Diffuser": {
+            "gap_mm": 0.6
+          },
+          "02A_Tray": {
+            "gap_mm": 1.3
+          },
+          "02B_Rim": {
+            "gap_mm": 0.6
+          }
+        }
+      },
+      "before_relief": {
+        "gap_mm": 0.0,
+        "interference_mm3": 0.003634
+      }
+    },
+    "C120": {
+      "sha256": "7cdca762299ccae0c29f5cc1bf34a5bad2906bc5ef720a993346911b3c49dde8",
+      "step": "SMD_tan_60_0.step",
+      "bounds": [
+        -16.3,
+        -15.7,
+        17.2,
+        17.5,
+        -0.845,
+        -0.6
+      ],
+      "source_side": "B",
+      "origin_xy": [
+        -16.0,
+        17.349999999999994
+      ],
+      "solids": 3,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 0.855
+        },
+        "02A_Tray": {
+          "gap_mm": 1.555
+        },
+        "02B_Rim": {
+          "gap_mm": 0.855
+        }
+      },
+      "guard_box": {
+        "added_xy_per_side": 0.15,
+        "height_including_solder": 0.5,
+        "gaps_mm": {
+          "02_Diffuser": {
+            "gap_mm": 0.6
+          },
+          "02A_Tray": {
+            "gap_mm": 1.3
+          },
+          "02B_Rim": {
+            "gap_mm": 0.6
+          }
+        }
+      },
+      "before_relief": {
+        "gap_mm": 0.0,
+        "interference_mm3": 0.013629
+      }
+    },
+    "C117": {
+      "sha256": "d5165f2c0cfc6ab4d02328cdd7062c34646f1c600f800ee493a0c0f0db688ba1",
+      "step": "SMD_tan_60_90.step",
+      "bounds": [
+        6.6,
+        6.9,
+        -21.6,
+        -21.0,
+        -0.845,
+        -0.6
+      ],
+      "source_side": "B",
+      "origin_xy": [
+        6.75,
+        -21.299999999999997
+      ],
+      "solids": 3,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 1.328277
+        },
+        "02A_Tray": {
+          "gap_mm": 1.555
+        },
+        "02B_Rim": {
+          "gap_mm": 1.328277
+        }
+      },
+      "guard_box": {
+        "added_xy_per_side": 0.15,
+        "height_including_solder": 0.5,
+        "gaps_mm": {
+          "02_Diffuser": {
+            "gap_mm": 1.135945
+          },
+          "02A_Tray": {
+            "gap_mm": 1.3
+          },
+          "02B_Rim": {
+            "gap_mm": 1.135945
+          }
+        }
+      }
+    },
+    "C119": {
+      "sha256": "d5165f2c0cfc6ab4d02328cdd7062c34646f1c600f800ee493a0c0f0db688ba1",
+      "step": "SMD_tan_60_90.step",
+      "bounds": [
+        -23.7,
+        -23.4,
+        -1.0,
+        -0.4,
+        -0.845,
+        -0.6
+      ],
+      "source_side": "B",
+      "origin_xy": [
+        -23.549999999999997,
+        -0.7000000000000028
+      ],
+      "solids": 3,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 0.903221
+        },
+        "02A_Tray": {
+          "gap_mm": 1.582213
+        },
+        "02B_Rim": {
+          "gap_mm": 0.903221
+        }
+      },
+      "guard_box": {
+        "added_xy_per_side": 0.15,
+        "height_including_solder": 0.5,
+        "gaps_mm": {
+          "02_Diffuser": {
+            "gap_mm": 0.612336
+          },
+          "02A_Tray": {
+            "gap_mm": 1.305739
+          },
+          "02B_Rim": {
+            "gap_mm": 0.612336
+          }
+        }
+      }
+    },
+    "C121": {
+      "sha256": "d5165f2c0cfc6ab4d02328cdd7062c34646f1c600f800ee493a0c0f0db688ba1",
+      "step": "SMD_tan_60_90.step",
+      "bounds": [
+        6.1,
+        6.4,
+        22.0,
+        22.6,
+        -0.845,
+        -0.6
+      ],
+      "source_side": "B",
+      "origin_xy": [
+        6.25,
+        22.299999999999997
+      ],
+      "solids": 3,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 1.003123
+        },
+        "02A_Tray": {
+          "gap_mm": 1.555
+        },
+        "02B_Rim": {
+          "gap_mm": 1.003123
+        }
+      },
+      "guard_box": {
+        "added_xy_per_side": 0.15,
+        "height_including_solder": 0.5,
+        "gaps_mm": {
+          "02_Diffuser": {
+            "gap_mm": 0.682776
+          },
+          "02A_Tray": {
+            "gap_mm": 1.3
+          },
+          "02B_Rim": {
+            "gap_mm": 0.682776
+          }
+        }
+      }
+    },
+    "C122": {
+      "sha256": "7cdca762299ccae0c29f5cc1bf34a5bad2906bc5ef720a993346911b3c49dde8",
+      "step": "SMD_tan_60_0.step",
+      "bounds": [
+        20.0,
+        20.6,
+        11.7,
+        12.0,
+        -0.845,
+        -0.6
+      ],
+      "source_side": "B",
+      "origin_xy": [
+        20.299999999999997,
+        11.849999999999994
+      ],
+      "solids": 3,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 0.873212
+        },
+        "02A_Tray": {
+          "gap_mm": 1.555
+        },
+        "02B_Rim": {
+          "gap_mm": 0.873212
+        }
+      },
+      "guard_box": {
+        "added_xy_per_side": 0.15,
+        "height_including_solder": 0.5,
+        "gaps_mm": {
+          "02_Diffuser": {
+            "gap_mm": 0.6
+          },
+          "02A_Tray": {
+            "gap_mm": 1.3
+          },
+          "02B_Rim": {
+            "gap_mm": 0.6
+          }
+        }
+      }
+    },
+    "C123": {
+      "sha256": "d5165f2c0cfc6ab4d02328cdd7062c34646f1c600f800ee493a0c0f0db688ba1",
+      "step": "SMD_tan_60_90.step",
+      "bounds": [
+        22.2,
+        22.5,
+        -4.4,
+        -3.8,
+        -0.845,
+        -0.6
+      ],
+      "source_side": "B",
+      "origin_xy": [
+        22.349999999999994,
+        -4.099999999999994
+      ],
+      "solids": 3,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 0.876234
+        },
+        "02A_Tray": {
+          "gap_mm": 1.555
+        },
+        "02B_Rim": {
+          "gap_mm": 0.876234
+        }
+      },
+      "guard_box": {
+        "added_xy_per_side": 0.15,
+        "height_including_solder": 0.5,
+        "gaps_mm": {
+          "02_Diffuser": {
+            "gap_mm": 0.6
+          },
+          "02A_Tray": {
+            "gap_mm": 1.3
+          },
+          "02B_Rim": {
+            "gap_mm": 0.6
+          }
+        }
+      }
+    },
+    "P1": {
+      "sha256": "b6ec7efe29d32251cb740c9d4bcd1d949810f3006fba4271360f797da95b75dd",
+      "step": "P1.step",
+      "bounds": [
+        -11.43,
+        11.43,
+        -26.5,
+        -13.5,
+        -2.4,
+        5.6
+      ],
+      "source_side": "F",
+      "origin_xy": [
+        0.0,
+        -15.090000000000003
+      ],
+      "solids": 37,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 0.4
+        },
+        "03_Lid": {
+          "gap_mm": 0.45
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 0.76
+        },
+        "02A_Tray": {
+          "gap_mm": 0.4
+        },
+        "02B_Rim": {
+          "gap_mm": 1.326297
+        },
+        "Cell": {
+          "gap_mm": 2.5
+        },
+        "01_Barrel": {
+          "gap_mm": 7.795737
+        }
+      },
+      "through_holes": [
+        [
+          "1",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "2",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "3",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "4",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "5",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "6",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "7",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "8",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "9",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "10",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "11",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "12",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "13",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "14",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "15",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "16",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "17",
+          0.0,
+          1.1,
+          0.097452
+        ],
+        [
+          "18",
+          0.0,
+          1.1,
+          0.097452
+        ]
+      ],
+      "solder_tail_below_bottom_mm": 1.8
+    },
+    "MIC1": {
+      "sha256": "a8773b086ba60d5ba1f3fdb5514e739ce83de3bb40505776aec598ba0bec757e",
+      "step": "MIC1.step",
+      "bounds": [
+        14.90932,
+        19.64908,
+        -22.87246,
+        -18.23254,
+        0.6,
+        1.709
+      ],
+      "source_side": "F",
+      "origin_xy": [
+        17.279200000000003,
+        -20.552499999999995
+      ],
+      "solids": 7,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 1.2
+        },
+        "03_Lid": {
+          "gap_mm": 3.891
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.891
+        }
+      },
+      "mic_port_xy": [
+        17.81543,
+        -20.10255
+      ],
+      "mic_port_r025_clearance": {
+        "03_Lid": {
+          "gap_mm": 0.826004
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 0.826004
+        }
+      },
+      "top_dot_xy": [
+        18.97147,
+        -20.43793
+      ],
+      "nearest_pin": [
+        0.205187,
+        "1"
+      ]
+    },
+    "MIC2": {
+      "sha256": "7b385861301374c69660d0fd2add7d24226b3675b62b656c5e0c84c547150381",
+      "step": "MIC2.step",
+      "bounds": [
+        -19.57118,
+        -14.83142,
+        -22.83426,
+        -18.19434,
+        0.6,
+        1.709
+      ],
+      "source_side": "F",
+      "origin_xy": [
+        -17.201300000000003,
+        -20.514300000000006
+      ],
+      "solids": 7,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 1.2
+        },
+        "03_Lid": {
+          "gap_mm": 3.891
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.891
+        }
+      },
+      "mic_port_xy": [
+        -17.73753,
+        -20.06435
+      ],
+      "mic_port_r025_clearance": {
+        "03_Lid": {
+          "gap_mm": 0.82604
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 0.82604
+        }
+      },
+      "top_dot_xy": [
+        -17.60799,
+        -18.86764
+      ],
+      "nearest_pin": [
+        0.205179,
+        "1"
+      ]
+    },
+    "U1": {
+      "sha256": "8034f9db3d83c24d5acf09a1e8732432ea4e8f60d56ce0603518a4e9c9aabe3f",
+      "step": "U1.step",
+      "bounds": [
+        -12.23,
+        -10.23,
+        12.855,
+        14.865,
+        -1.364,
+        -0.6
+      ],
+      "source_side": "B",
+      "origin_xy": [
+        -11.230000000000004,
+        13.86
+      ],
+      "solids": 13,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 1.036
+        },
+        "03_Lid": {
+          "gap_mm": 6.2
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 6.2
+        },
+        "02A_Tray": {
+          "gap_mm": 1.036
+        },
+        "02B_Rim": {
+          "gap_mm": 3.204955
+        },
+        "Cell": {
+          "gap_mm": 3.545
+        },
+        "01_Barrel": {
+          "gap_mm": 8.911864
+        }
+      },
+      "top_dot_xy": [
+        -11.89,
+        14.52
+      ],
+      "nearest_pin": [
+        0.322025,
+        "1"
+      ]
+    },
+    "Q1": {
+      "sha256": "1ce530f6f07333e3ea0e9aa8a244611bfaedbf1a1fbde4d7640f82b9fb0bf815",
+      "step": "Q1.step",
+      "bounds": [
+        -11.6749,
+        -8.7409,
+        12.5598,
+        15.4598,
+        0.6,
+        1.734
+      ],
+      "source_side": "F",
+      "origin_xy": [
+        -10.207899999999995,
+        14.009799999999998
+      ],
+      "solids": 11,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 3.0
+        },
+        "03_Lid": {
+          "gap_mm": 3.866
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.866
+        }
+      },
+      "top_dot_xy": [
+        -10.5679,
+        14.9958
+      ],
+      "nearest_pin": [
+        0.641012,
+        "1"
+      ]
+    },
+    "Q2": {
+      "sha256": "21a816f8a2c50e0ad3ac44bf7d4f089eea64706e58afb11e3fded0de7083cbeb",
+      "step": "Q2.step",
+      "bounds": [
+        -11.6749,
+        -8.7409,
+        9.3274,
+        12.2274,
+        0.6,
+        1.734
+      ],
+      "source_side": "F",
+      "origin_xy": [
+        -10.207899999999995,
+        10.7774
+      ],
+      "solids": 11,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 3.0
+        },
+        "03_Lid": {
+          "gap_mm": 3.866
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.866
+        }
+      },
+      "top_dot_xy": [
+        -10.5679,
+        11.7634
+      ],
+      "nearest_pin": [
+        0.641012,
+        "1"
+      ]
+    },
+    "J4": {
+      "sha256": "4b2323d2a8eed26b47caa843419c253cbcea1ff48b0e19aceacdec01c4352f93",
+      "step": "J4.step",
+      "bounds": [
+        19.50616,
+        22.99122,
+        -17.28473,
+        -13.97048,
+        0.60001,
+        1.85001
+      ],
+      "source_side": "F",
+      "origin_xy": [
+        21.248999999999995,
+        -15.628
+      ],
+      "solids": 1,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 1.20001
+        },
+        "03_Lid": {
+          "gap_mm": 3.74999
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.74999
+        }
+      }
+    },
+    "J2": {
+      "sha256": "3d0a7e9a6f636a755bb89fa47b7f00c67ac179b67e4e397b185f7471851e5bbe",
+      "step": "J2.step",
+      "bounds": [
+        -4.475,
+        4.465,
+        20.8,
+        28.4,
+        -0.20105,
+        3.86047
+      ],
+      "source_side": "F",
+      "origin_xy": [
+        -0.0049999999999954525,
+        24.299999999999997
+      ],
+      "solids": 1,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 0.39895
+        },
+        "03_Lid": {
+          "gap_mm": 1.739713
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 1.739713
+        }
+      }
+    },
+    "J6": {
+      "sha256": "63b1ff1045c965367a7dc65bf5e97929f9e73560ca7b57563ca6316b80b7a375",
+      "step": "J6.step",
+      "bounds": [
+        -6.59276,
+        6.60724,
+        4.15643,
+        10.15643,
+        0.6001,
+        2.6101
+      ],
+      "source_side": "F",
+      "origin_xy": [
+        0.007999999999995566,
+        7.109999999999999
+      ],
+      "solids": 20,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 3.000098
+        },
+        "03_Lid": {
+          "gap_mm": 2.989902
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 2.989902
+        }
+      }
+    },
+    "TF1": {
+      "sha256": "2e3f39720f09b27ac529dc18827a084647c16607e28357c9163097e2e1909a06",
+      "step": "TF1.step",
+      "bounds": [
+        -25.13,
+        -10.12738,
+        -8.6,
+        7.5,
+        0.0501,
+        2.5001
+      ],
+      "source_side": "F",
+      "origin_xy": [
+        -11.129999999999995,
+        7.200000000000003
+      ],
+      "solids": 1,
+      "gaps_mm": {
+        "02_Diffuser": {
+          "gap_mm": 1.250099
+        },
+        "03_Lid": {
+          "gap_mm": 3.099901
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.099901
+        }
+      }
+    }
+  },
+  "screened_neighbour_pairs": {
+    "P1_C117": {
+      "gap_mm": 1.304329
+    },
+    "Q2_Q1": {
+      "gap_mm": 0.3324
+    },
+    "SW1_C120": {
+      "gap_mm": 1.311208
+    },
+    "Key3_Key2": {
+      "gap_mm": 1.518558
+    },
+    "Key4_Key3": {
+      "gap_mm": 1.525046
+    },
+    "Key5_Key4": {
+      "gap_mm": 1.495792
+    }
+  },
+  "bottom_wiring": {
+    "J1": {
+      "direct_underside_xy_centered_usb_up": [
+        [
+          1,
+          "GND",
+          19.5,
+          5.405
+        ],
+        [
+          2,
+          "BAT",
+          19.5,
+          6.655
+        ]
+      ],
+      "window_whd": [
+        3.6,
+        4.55,
+        8.0
+      ],
+      "straight_beyond_shroud_mm": {
+        "02_Diffuser": {
+          "gap_mm": 1.930389
+        },
+        "02A_Tray": {
+          "gap_mm": 1.930389
+        },
+        "02B_Rim": {
+          "gap_mm": 3.491852
+        },
+        "Cell": {
+          "gap_mm": 0.932958
+        },
+        "01_Barrel": {
+          "gap_mm": 5.405421
+        },
+        "Speaker": {
+          "gap_mm": 5.316555
+        }
+      }
+    },
+    "H3": {
+      "direct_underside_xy_centered_usb_up": [
+        [
+          1,
+          "NetC42_1",
+          19.5,
+          -5.805
+        ],
+        [
+          2,
+          "NetC39_2",
+          19.5,
+          -4.555
+        ]
+      ],
+      "window_whd": [
+        3.6,
+        4.55,
+        8.0
+      ],
+      "straight_beyond_shroud_mm": {
+        "02_Diffuser": {
+          "gap_mm": 1.930389
+        },
+        "02A_Tray": {
+          "gap_mm": 1.930389
+        },
+        "02B_Rim": {
+          "gap_mm": 4.027659
+        },
+        "Cell": {
+          "gap_mm": 0.932958
+        },
+        "01_Barrel": {
+          "gap_mm": 5.728333
+        },
+        "Speaker": {
+          "gap_mm": 5.144046
+        }
+      }
+    },
+    "J9": {
+      "direct_underside_xy_centered_usb_up": [
+        [
+          1,
+          "RTC_IN",
+          -16.2,
+          6.44
+        ],
+        [
+          2,
+          "GND",
+          -16.2,
+          5.44
+        ]
+      ],
+      "window_whd": [
+        3.9,
+        4.35,
+        8.0
+      ],
+      "straight_beyond_shroud_mm": {
+        "02_Diffuser": {
+          "gap_mm": 0.5
+        },
+        "02A_Tray": {
+          "gap_mm": 0.5
+        },
+        "02B_Rim": {
+          "gap_mm": 3.034113
+        },
+        "Cell": {
+          "gap_mm": 0.747042
+        },
+        "01_Barrel": {
+          "gap_mm": 4.727975
+        },
+        "Speaker": {
+          "gap_mm": 5.883032
+        }
+      }
+    }
+  },
+  "access_clearance_probes": {
+    "J2_shield_extension": {
+      "whd_xyz_deg": [
+        8.94,
+        8.0,
+        3.26,
+        -0.005,
+        32.4,
+        0.6,
+        0
+      ],
+      "gaps_mm": {
+        "03_Lid": {
+          "gap_mm": 1.74
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 1.74
+        },
+        "02_Diffuser": {
+          "gap_mm": 1.2
+        },
+        "02A_Tray": {
+          "gap_mm": 3.0
+        },
+        "02B_Rim": {
+          "gap_mm": 1.2
+        }
+      }
+    },
+    "J2_shell_fastener_window": {
+      "whd_xyz_deg": [
+        8.94,
+        7.35,
+        0.9,
+        -0.005,
+        24.725,
+        -0.3,
+        0
+      ],
+      "gaps_mm": {
+        "03_Lid": {
+          "gap_mm": 5.0
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 5.0
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.3
+        },
+        "02A_Tray": {
+          "gap_mm": 2.1
+        },
+        "02B_Rim": {
+          "gap_mm": 0.3
+        }
+      }
+    },
+    "J2_external_clearance": {
+      "whd_xyz_deg": [
+        11.6,
+        8.0,
+        5.15,
+        -0.005,
+        33.15,
+        -0.295,
+        0
+      ],
+      "gaps_mm": {
+        "03_Lid": {
+          "gap_mm": 0.759951
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 0.759951
+        },
+        "02_Diffuser": {
+          "gap_mm": 0.33989
+        },
+        "02A_Tray": {
+          "gap_mm": 2.110338
+        },
+        "02B_Rim": {
+          "gap_mm": 0.33989
+        }
+      }
+    },
+    "TF1_card_path": {
+      "whd_xyz_deg": [
+        13.87,
+        11.0,
+        1.0,
+        -32.065,
+        -0.55,
+        0.84,
+        0
+      ],
+      "gaps_mm": {
+        "03_Lid": {
+          "gap_mm": 3.76
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.76
+        },
+        "02_Diffuser": {
+          "gap_mm": 1.44
+        },
+        "02A_Tray": {
+          "gap_mm": 3.24
+        },
+        "02B_Rim": {
+          "gap_mm": 1.44
+        }
+      }
+    },
+    "TF1_mouth_full": {
+      "whd_xyz_deg": [
+        13.87,
+        11.0,
+        1.32,
+        -32.065,
+        -0.55,
+        0.84,
+        0
+      ],
+      "gaps_mm": {
+        "03_Lid": {
+          "gap_mm": 3.44
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.44
+        },
+        "02_Diffuser": {
+          "gap_mm": 1.44
+        },
+        "02A_Tray": {
+          "gap_mm": 3.24
+        },
+        "02B_Rim": {
+          "gap_mm": 1.44
+        }
+      }
+    },
+    "J6_flip_90": {
+      "whd_xyz_deg": [
+        13.4,
+        6.0,
+        3.6,
+        0.008,
+        7.11,
+        0.6,
+        0
+      ],
+      "gaps_mm": {
+        "03_Lid": {
+          "gap_mm": 1.4
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 1.4
+        }
+      }
+    },
+    "J4_mated_trial": {
+      "whd_xyz_deg": [
+        3.6,
+        3.6,
+        2.5,
+        21.249,
+        -15.628,
+        0.6,
+        0
+      ],
+      "gaps_mm": {
+        "03_Lid": {
+          "gap_mm": 2.5
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 2.5
+        }
+      }
+    },
+    "J3_FPC_window": {
+      "whd_xyz_deg": [
+        17.75,
+        3.15,
+        8.0,
+        0.0,
+        -0.06,
+        0.6,
+        0
+      ],
+      "gaps_mm": {
+        "03_Lid": {
+          "gap_mm": 0.685
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 0.685
+        }
+      }
+    },
+    "SW1_slide": {
+      "whd_xyz_deg": [
+        3.9,
+        2.4,
+        1.4,
+        -17.51217250107137,
+        22.755683683713528,
+        0.9,
+        37.5
+      ],
+      "gaps_mm": {
+        "03_Lid": {
+          "gap_mm": 3.3
+        },
+        "03H_Lid_Header": {
+          "gap_mm": 3.3
+        },
+        "02_Diffuser": {
+          "gap_mm": 1.5
+        },
+        "02A_Tray": {
+          "gap_mm": 3.3
+        },
+        "02B_Rim": {
+          "gap_mm": 1.5
+        }
+      }
+    }
+  },
+  "through_section_columns": [
+    "x",
+    "y",
+    "width",
+    "depth",
+    "pin_ref",
+    "drill_center_x",
+    "drill_center_y",
+    "drill_width",
+    "drill_length",
+    "centroid_error",
+    "metal_area_outside_nominal_hole_mm2"
+  ],
+  "through_section_note": "Section taken 0.105-0.115 mm into the board. On J2 nominal locator positions have numeric source pin IDs but are unplated and not electrical contacts.",
+  "through_section": {
+    "J2": [
+      [
+        -4.325,
+        25.8,
+        0.3,
+        0.8,
+        "MTB",
+        -4.33,
+        25.8,
+        0.6,
+        1.4,
+        0.005,
+        0.0
+      ],
+      [
+        -4.32853,
+        21.66765,
+        0.3,
+        1.1,
+        "MTB",
+        -4.33,
+        21.52,
+        0.6,
+        1.7,
+        0.14765,
+        0.0
+      ],
+      [
+        4.31853,
+        21.66765,
+        0.3,
+        1.1,
+        "MTB",
+        4.32,
+        21.52,
+        0.6,
+        1.7,
+        0.14765,
+        0.0
+      ],
+      [
+        4.315,
+        25.8,
+        0.3,
+        0.8,
+        "MTB",
+        4.32,
+        25.8,
+        0.6,
+        1.4,
+        0.005,
+        0.0
+      ],
+      [
+        -2.895,
+        22.12,
+        0.5,
+        0.5,
+        "2",
+        -2.895,
+        22.12,
+        0.76,
+        0.76,
+        0.0,
+        0.0
+      ],
+      [
+        2.885,
+        22.12,
+        0.5,
+        0.5,
+        "2",
+        2.885,
+        22.12,
+        0.76,
+        0.76,
+        0.0,
+        0.0
+      ]
+    ],
+    "TF1": [
+      [
+        -21.13,
+        4.4,
+        0.8,
+        0.8,
+        "",
+        -21.13,
+        4.4,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -21.13,
+        -3.6,
+        0.8,
+        0.8,
+        "",
+        -21.13,
+        -3.6,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "P1": [
+      [
+        -10.16,
+        -16.36,
+        0.64,
+        0.64,
+        "18",
+        -10.16,
+        -16.36,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        -10.16,
+        -13.82,
+        0.64,
+        0.64,
+        "17",
+        -10.16,
+        -13.82,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        -7.62,
+        -16.36,
+        0.64,
+        0.64,
+        "16",
+        -7.62,
+        -16.36,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        -7.62,
+        -13.82,
+        0.64,
+        0.64,
+        "15",
+        -7.62,
+        -13.82,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        -5.08,
+        -16.36,
+        0.64,
+        0.64,
+        "14",
+        -5.08,
+        -16.36,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        -5.08,
+        -13.82,
+        0.64,
+        0.64,
+        "13",
+        -5.08,
+        -13.82,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        -2.54,
+        -16.36,
+        0.64,
+        0.64,
+        "12",
+        -2.54,
+        -16.36,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        -2.54,
+        -13.82,
+        0.64,
+        0.64,
+        "11",
+        -2.54,
+        -13.82,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -16.36,
+        0.64,
+        0.64,
+        "10",
+        0.0,
+        -16.36,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -13.82,
+        0.64,
+        0.64,
+        "9",
+        0.0,
+        -13.82,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        2.54,
+        -16.36,
+        0.64,
+        0.64,
+        "8",
+        2.54,
+        -16.36,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        2.54,
+        -13.82,
+        0.64,
+        0.64,
+        "7",
+        2.54,
+        -13.82,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        5.08,
+        -16.36,
+        0.64,
+        0.64,
+        "6",
+        5.08,
+        -16.36,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        5.08,
+        -13.82,
+        0.64,
+        0.64,
+        "5",
+        5.08,
+        -13.82,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        7.62,
+        -16.36,
+        0.64,
+        0.64,
+        "4",
+        7.62,
+        -16.36,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        7.62,
+        -13.82,
+        0.64,
+        0.64,
+        "3",
+        7.62,
+        -13.82,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        10.16,
+        -16.36,
+        0.64,
+        0.64,
+        "2",
+        10.16,
+        -16.36,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ],
+      [
+        10.16,
+        -13.82,
+        0.64,
+        0.64,
+        "1",
+        10.16,
+        -13.82,
+        1.1,
+        1.1,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "detected_body_or_corridor_collisions": [],
+  "print_mesh_checks": {
+    "02_Diffuser": {
+      "stl_sha256": "0fb47c3a8c7be52136c5c1272815cec545ef5b84b18bffe791c52dd499efb9e5",
+      "vertices": 10394,
+      "triangles": 20804,
+      "edges": 31206,
+      "pairwise_edge_count_2": true,
+      "winding_consistent": true,
+      "connected": true,
+      "volume_mm3": 7404.634053,
+      "step_volume_delta_percent": -0.017714,
+      "contact_test": "Axis-aligned capacitor guards tested against every touching triangle with a 13-axis SAT. Limit is the extra expansion of an already guarded box along each axis, not Euclidean distance.",
+      "checks": {
+        "C117": {
+          "enlarged_width_mm": 0.6,
+          "enlarged_depth_mm": 0.9,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.89539,
+          "surface_intersection": false
+        },
+        "C118": {
+          "enlarged_width_mm": 0.9,
+          "enlarged_depth_mm": 0.6,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C119": {
+          "enlarged_width_mm": 0.6,
+          "enlarged_depth_mm": 0.9,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C120": {
+          "enlarged_width_mm": 0.9,
+          "enlarged_depth_mm": 0.6,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C121": {
+          "enlarged_width_mm": 0.6,
+          "enlarged_depth_mm": 0.9,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C122": {
+          "enlarged_width_mm": 0.9,
+          "enlarged_depth_mm": 0.6,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C123": {
+          "enlarged_width_mm": 0.6,
+          "enlarged_depth_mm": 0.9,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        }
+      }
+    },
+    "02B_Rim": {
+      "stl_sha256": "00029023cfeeeaca087e4bd2a948bbaa26f7a204bfeb4c978080008a3bf2b503",
+      "vertices": 4912,
+      "triangles": 9836,
+      "edges": 14754,
+      "pairwise_edge_count_2": true,
+      "winding_consistent": true,
+      "connected": true,
+      "volume_mm3": 1579.961653,
+      "step_volume_delta_percent": -0.017797,
+      "contact_test": "Axis-aligned capacitor guards tested against every touching triangle with a 13-axis SAT. Limit is the extra expansion of an already guarded box along each axis, not Euclidean distance.",
+      "checks": {
+        "C117": {
+          "enlarged_width_mm": 0.6,
+          "enlarged_depth_mm": 0.9,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.89539,
+          "surface_intersection": false
+        },
+        "C118": {
+          "enlarged_width_mm": 0.9,
+          "enlarged_depth_mm": 0.6,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C119": {
+          "enlarged_width_mm": 0.6,
+          "enlarged_depth_mm": 0.9,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C120": {
+          "enlarged_width_mm": 0.9,
+          "enlarged_depth_mm": 0.6,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C121": {
+          "enlarged_width_mm": 0.6,
+          "enlarged_depth_mm": 0.9,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C122": {
+          "enlarged_width_mm": 0.9,
+          "enlarged_depth_mm": 0.6,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        },
+        "C123": {
+          "enlarged_width_mm": 0.6,
+          "enlarged_depth_mm": 0.9,
+          "height_mm": 0.5,
+          "additional_Linf_margin_mm": 0.59998,
+          "surface_intersection": false
+        }
+      }
+    }
+  },
+  "feature_check": {
+    "purpose": "MLCC spatial margin vs newly relieved outer ring",
+    "range": "C117-C123",
+    "reference_old_diffuser_sha256": "40f466ed564f694d345ff0ff38d15e7573e9cad9e2447a446db566cae5fd30ab",
+    "current_relief_drawing_sha256": "74ce0a78c38c4197917890e958123a1dc5932728e52a0e0bf12685ee4b7816f2",
+    "guard_extra_per_side_mm": 0.15,
+    "guard_total_height_mm": 0.5
+  }
+}

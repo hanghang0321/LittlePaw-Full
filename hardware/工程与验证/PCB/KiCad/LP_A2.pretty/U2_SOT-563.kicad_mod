@@ -1,0 +1,143 @@
+(footprint "U2_SOT-563"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U2"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "9b9dfb07-f5d5-4c0e-82a8-cc797c327a86")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.065)
+			)
+		)
+	)
+	(property "Value" "AP61200Z6-7"
+		(at 0 -1.1 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6031ce35-eca6-4fcf-90ae-e7766e02d68a")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "f8eb2e04-c3fe-45e2-b6d5-e321e81a6ed5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "c3b6b905-874b-49a9-9551-7d93b8d8beca")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "MPN" "AP61200Z6-7"
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "9bdab3cd-6814-5195-ae05-54a035a500d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "LCSC" "C5244556"
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "9ff4c641-b0b6-51ba-bf64-cd7aa3c8a46b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0.701549 0.957868) (xy 0.648374 0.96973) (xy -0.651618 0.957347) (xy -0.700001 0.946656) (xy -1.124526 0.754303)
+			(xy -1.161684 0.727981) (xy -1.18636 0.68971) (xy -1.195 0.645) (xy -1.195 -0.645) (xy -1.186727 -0.688784)
+			(xy -1.16305 -0.72653) (xy -1.127232 -0.753036) (xy -0.702698 -0.958287) (xy -0.650465 -0.970251)
+			(xy 0.649509 -0.970254) (xy 0.701647 -0.958335) (xy 1.127138 -0.753082) (xy 1.163002 -0.726582) (xy 1.186715 -0.688816)
+			(xy 1.195 -0.645) (xy 1.195 0.645) (xy 1.1867 0.688853) (xy 1.162949 0.726639) (xy 1.127032 0.753133)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2f7490a0-ef35-55f0-adea-8ba2a12f3e08")
+	)
+	(pad "1" smd rect
+		(at -0.635 -0.5)
+		(size 0.67 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ad4a9a27-1d5f-5f77-bea4-b66cf2387c28")
+	)
+	(pad "2" smd rect
+		(at -0.635 0)
+		(size 0.67 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d06d8c45-9b15-5c86-8646-0a6e9056c942")
+	)
+	(pad "3" smd rect
+		(at -0.635 0.5)
+		(size 0.67 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "df20a515-17f6-58fa-90a6-2907ef6117fd")
+	)
+	(pad "4" smd rect
+		(at 0.635 0.5)
+		(size 0.67 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "80a366e4-6da7-5b99-98a0-64f40d44e962")
+	)
+	(pad "5" smd rect
+		(at 0.635 0)
+		(size 0.67 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2927ca62-2aab-5608-b614-9cf0b6e7f16f")
+	)
+	(pad "6" smd rect
+		(at 0.635 -0.5)
+		(size 0.67 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b270c030-9702-59f7-876f-9f8b3b497f10")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/U2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
