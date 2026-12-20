@@ -19,3 +19,7 @@ Source location: https://github.com/hanghang0321/LittlePaw-Full
 ## 制作前请读
 
 这是 A2.5 工程样板设计，文件检查与仿真不能保证实物可用。制造者须自行复核工艺、供电、发热、锂电池、装配及合规性。未完成工厂审单、首件焊装及实物验证，请先做小批试制，勿直接批量生产。
+
+## 2026-12-20 · 日常语音应用
+
+新增 [software](software) 作为完整版 A2.5 语音程序的推荐入口，附带合并镜像、只读校验脚本与许可。原有 `hardware` 下的 A2.5 生产文件、原工装和发行标签保持不变。原创应用及新增校验脚本按 [MIT](software/LICENSE-MIT.txt) 提供，编译依赖与模型保留[第三方许可](software/Firmware-Notices.txt)。源码见 [LittlePaw-Firmware v1.0.0](https://github.com/hanghang0321/LittlePaw-Firmware/tree/v1.0.0/full)。

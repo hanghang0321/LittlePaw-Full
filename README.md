@@ -8,7 +8,15 @@
 
 > **第一次来，先打开离线小手册。** 完整解压工程，打开 `hardware` 里的 `A2.5-先看这里.html`。无需先安装电路设计软件。只看电路也可以直接读[原理图 PDF](hardware/工程与验证/PCB/LittlePaw-A2.5-Schematic.pdf)。
 
-**当前进度**　A2.5 是参照[微雪 ESP32-S3-AUDIO-Board](https://docs.waveshare.net/ESP32-S3-AUDIO-Board/)公开资料重新设计的四层工程样板。布线、部分器件和供电有调整，原板内部层数未经切片确认。本版已做文件检查和数字试装，尚未实物打样、打印或通电。仓库提供硬件和灯环自检程序，日常语音应用需要另行适配。
+**当前进度**　A2.5 是参照[微雪 ESP32-S3-AUDIO-Board](https://docs.waveshare.net/ESP32-S3-AUDIO-Board/)公开资料重新设计的四层工程样板。布线、部分器件和供电有调整，原板内部层数未经切片确认。本版已做文件检查和数字试装，尚未实物打样、打印或通电。硬件包中保留硬件和灯环自检程序，配套日常语音固件已单独提供。
+
+## 🎙️ 让小爪开口说话
+
+**[下载完整版 A2.5 推荐语音固件](https://github.com/hanghang0321/LittlePaw-Firmware/releases/download/v1.0.0/LittlePaw-Full-A2.5-Voice-0x0.bin)**　·　[Windows 控制台，内置镜像](https://github.com/hanghang0321/LittlePaw-Console/releases/download/v1.0.0/LittlePaw-Console-Windows-x64.exe)　·　[其他系统](https://github.com/hanghang0321/LittlePaw-Console/releases/tag/v1.0.0)
+
+第一次上电，请先按[原版工装手册](hardware/工程与验证/首板自检/首板点亮.md)做硬件自检。通过后，再到 [software](software) 使用这一版的语音程序。原硬件压缩包仍按发布时的内容保留。日常程序从 `0x0` 写入，会覆盖配网区。换 Wi-Fi 时不用重刷。
+
+[配网和按键说明](software/README.md)　·　[校验值](software/SHA256SUMS.txt)　·　[本板固件源码](https://github.com/hanghang0321/LittlePaw-Firmware/tree/v1.0.0/full)　·　[控制台源码](https://github.com/hanghang0321/LittlePaw-Console)
 
 ## 🧭 先认认小爪的正反面
 
@@ -96,7 +104,7 @@ FR-4，成品厚 1.20 mm，沉金，绿油白字。由正面向背面依次压�
 
 ## 🐾 一起养小爪
 
-本项目原创设计采用 [CERN-OHL-P 2.0](LICENSE)，允许商用和改版。分发时请保留许可和来源说明，分发修改版源文件时请写明改了什么、何时修改。参考设计与第三方组件各自适用的条款见 [NOTICE](NOTICE.md)。
+本项目原创硬件设计采用 [CERN-OHL-P 2.0](LICENSE)，允许商用和改版。分发时请保留许可和来源说明，分发修改版源文件时请写明改了什么、何时修改。参考设计与第三方组件各自适用的条款见 [NOTICE](NOTICE.md)。
 
 [本版发布页](https://github.com/hanghang0321/LittlePaw-Full/releases/tag/A2.5) · [硬件文件校验表](hardware/SHA256SUMS.txt) · [反馈打样结果](https://github.com/hanghang0321/LittlePaw-Full/issues)
 
